@@ -1,7 +1,7 @@
 import type { Lang } from './i18n';
 import bikeData from '../data/bike.json';
 
-export type BikeCat = 'mare' | 'apuane';
+export type BikeCat = 'lago' | 'monti';
 export type Diff = 'easy' | 'mid' | 'hard';
 export interface BikeRoute {
   cat: BikeCat; n: number; name: string; slug: string; diff: Diff; km: number; gain: number;
@@ -12,11 +12,11 @@ export interface BikeRoute {
   poly: [number, number][] | null; prof: [number, number][] | null;
 }
 export const routes = bikeData as unknown as BikeRoute[];
-export const CATS: BikeCat[] = ['mare', 'apuane'];
+export const CATS: BikeCat[] = ['lago', 'monti'];
 
 export const CAT: Record<BikeCat, { label: Record<Lang, string>; claim: Record<Lang, string>; intro: Record<Lang, string>; map: string }> = {
-  mare: { label: { it: 'Lungomare', de: 'Uferpromenade', en: 'Seafront' }, claim: { it: 'La Lago Maggiore in piano, con il mare accanto', de: 'Die Lago Maggiore ganz flach, mit dem Meer daneben', en: 'Lago Maggiore on the flat, with the sea alongside' }, intro: { it: 'Il viale a mare verso Viareggio e Marina di Massa e la strada per Pietrasanta: percorsi pianeggianti, per tutti.', de: 'Die Promenade nach Viareggio und Marina di Massa und der Weg nach Pietrasanta: flache Strecken für alle.', en: 'The seafront to Viareggio and Marina di Massa and the road to Pietrasanta: flat routes for everyone.' }, map: '' },
-  apuane: { label: { it: 'Alpi Apuane', de: 'Apuanische Alpen', en: 'Apuan Alps' }, claim: { it: 'Le montagne del marmo, a mezz’ora dal mare', de: 'Die Marmorberge, eine halbe Stunde vom Meer', en: 'The marble mountains, half an hour from the sea' }, intro: { it: 'Le valli alle spalle di Seravezza, tra cave e borghi di montagna. Per ciclisti allenati o in e-bike.', de: 'Die Täler hinter Seravezza, zwischen Marmorbrüchen und Bergdörfern. Für Trainierte oder mit E-Bike.', en: 'The valleys behind Seravezza, among quarries and mountain villages. For fit riders or e-bikes.' }, map: '' },
+  lago: { label: {"it": "Lungolago", "de": "Seeufer", "en": "Lakefront"}, claim: {"it": "Le rive in piano, davanti alle Isole Borromee", "de": "Flach am Ufer, gegenüber den Borromäischen Inseln", "en": "The shores on the flat, facing the Borromean Islands"}, intro: {"it": "Ville, giardini e imbarcaderi lungo la sponda piemontese: percorsi per tutti, con il battello per il rientro.", "de": "Villen, Gärten und Anlegestellen am piemontesischen Ufer: Strecken für alle, mit dem Schiff für die Rückfahrt.", "en": "Villas, gardens and landing stages along the Piedmont shore: routes for everyone, with the ferry for the way back."}, map: '' },
+  monti: { label: {"it": "Il Mottarone", "de": "Der Mottarone", "en": "The Mottarone"}, claim: {"it": "Dal lago alla vetta, tra due laghi", "de": "Vom See zum Gipfel, zwischen zwei Seen", "en": "From the lake to the summit, between two lakes"}, intro: {"it": "La salita storica da Stresa al Mottarone, con il panorama sul Lago Maggiore, sul Lago d’Orta e sul Monte Rosa.", "de": "Der historische Anstieg von Stresa zum Mottarone, mit Blick auf Lago Maggiore, Ortasee und Monte Rosa.", "en": "The historic climb from Stresa to the Mottarone, with views of Lake Maggiore, Lake Orta and Monte Rosa."}, map: '' },
 };
 
 export const DIFF: Record<Diff, Record<Lang, string>> = {
@@ -26,10 +26,10 @@ export const DIFF: Record<Diff, Record<Lang, string>> = {
 };
 
 export const NOTES: Record<string, Record<Lang, string>> = {
-  viareggio: { it: 'Adatto a qualsiasi bicicletta, percorribile tutto l’anno. Sola andata; si torna sulla stessa strada o in treno da Viareggio.', de: 'Für jedes Rad geeignet, ganzjährig befahrbar. Einfache Strecke; zurück auf demselben Weg oder mit dem Zug ab Viareggio.', en: 'Suitable for any bike, rideable all year round. One way; return the same way or by train from Viareggio.' },
-  massa: { it: 'Sola andata, si torna sulla stessa strada. D’estate il lungomare è molto frequentato.', de: 'Einfache Strecke, zurück auf demselben Weg. Im Sommer ist die Promenade sehr belebt.', en: 'One way, back the same way. In summer the seafront is busy.' },
-  pietrasanta: { it: 'Adatto a tutti, con alcuni tratti su strade urbane aperte al traffico.', de: 'Für alle geeignet, mit einigen Abschnitten auf Stadtstraßen mit Verkehr.', en: 'Suitable for everyone, with some stretches on town roads open to traffic.' },
-  levigliani: { it: 'Strada di montagna aperta al traffico, anche dei mezzi pesanti delle cave: luci accese e attenzione. Per ciclisti allenati o in e-bike.', de: 'Bergstraße mit Verkehr, auch Lastwagen aus den Marmorbrüchen: Licht an und Vorsicht. Für Trainierte oder mit E-Bike.', en: 'A mountain road open to traffic, including quarry lorries: lights on and take care. For fit riders or e-bikes.' },
+  feriolo: {"it": "Sola andata su strada statale; rientro in battello o in treno da Baveno.", "de": "Einfache Strecke auf der Staatsstraße; Rückfahrt mit Schiff oder Bahn ab Baveno.", "en": "One way on the main road; back by ferry or by train from Baveno."},
+  ghiffa: {"it": "Sola andata, con brevi saliscendi; rientro in battello.", "de": "Einfache Strecke mit kurzem Auf und Ab; Rückfahrt mit dem Schiff.", "en": "One way with short ups and downs; back by ferry."},
+  belgirate: {"it": "Sola andata su strada statale; rientro in treno o in battello.", "de": "Einfache Strecke auf der Staatsstraße; Rückfahrt mit Bahn oder Schiff.", "en": "One way on the main road; back by train or ferry."},
+  mottarone: {"it": "Strada di montagna aperta al traffico, in parte a pedaggio per le auto. Per ciclisti allenati o in e-bike.", "de": "Bergstraße mit Verkehr, für Autos teils mautpflichtig. Für Trainierte oder mit E-Bike.", "en": "A mountain road open to traffic, partly tolled for cars. For fit riders or e-bikes."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));
