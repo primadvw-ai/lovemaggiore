@@ -1,0 +1,101 @@
+{
+ "_note": "Mercati da joydellavita.com e ticino.ch (Arona), raccolti l'8 dicembre 2026: da verificare con i Comuni. Isole di Luce da siviaggia.it (27 ottobre 2026).",
+ "updated": "2026-12-08",
+ "page": {
+  "brand": "Lovemaggiore",
+  "email": "info@lovemaggiore.eu",
+  "title": {
+   "it": "Mercati sul Lago Maggiore.",
+   "de": "Märkte am Lago Maggiore.",
+   "en": "Markets on Lake Maggiore."
+  },
+  "intro": {
+   "it": "Il mercato storico di Luino, quelli di Intra, Arona, Stresa e Cannobio giorno per giorno, con le Isole di Luce.",
+   "de": "Der historische Markt von Luino und die Märkte von Intra, Arona, Stresa und Cannobio Tag für Tag, dazu die Isole di Luce.",
+   "en": "The historic Luino market and those of Intra, Arona, Stresa and Cannobio day by day, with the Isole di Luce."
+  },
+  "weeklyLater": {
+   "it": "Gli altri mercati del lago arrivano qui a breve, verificati con i Comuni.",
+   "de": "Die übrigen Märkte am See folgen in Kürze, geprüft bei den Gemeinden.",
+   "en": "The other lakeside markets are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Isole di Luce",
+   "town": "Stresa",
+   "where": "Isola Bella, Isola dei Pescatori, Baveno e Pallanza",
+   "sponda": "stresa",
+   "from": "2026-12-04",
+   "to": "2027-01-10",
+   "text": {
+    "it": "Quarta edizione, \"Un Cantico d’acqua e luce\": installazioni e videomapping ogni sera dalle 17 alle 0.30 sull’Isola Bella, sull’Isola dei Pescatori, sulla chiesa dei Santi Gervaso e Protaso a Baveno e sul municipio di Pallanza.",
+    "de": "Vierte Ausgabe, \"Un Cantico d’acqua e luce\": Installationen und Videomapping jeden Abend von 17 bis 0.30 Uhr auf der Isola Bella, der Isola dei Pescatori, der Kirche Santi Gervaso e Protaso in Baveno und dem Rathaus von Pallanza.",
+    "en": "Fourth edition, \"Un Cantico d’acqua e luce\": installations and video mapping every evening from 5 pm to 12.30 am on Isola Bella, Isola dei Pescatori, the church of Santi Gervaso e Protaso in Baveno and the Pallanza town hall."
+   },
+   "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/"
+  }
+ ],
+ "markets": [
+  {
+   "day": 2,
+   "town": "Arona",
+   "where": "Viale della Repubblica",
+   "sponda": "arona",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 2,
+   "town": "Laveno Mombello",
+   "where": "Centro",
+   "sponda": "lombarda",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 3,
+   "town": "Luino",
+   "where": "Centro e lungolago",
+   "sponda": "lombarda",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "9-16"
+  },
+  {
+   "day": 5,
+   "town": "Stresa",
+   "where": "Centro",
+   "sponda": "stresa",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 6,
+   "town": "Verbania Intra",
+   "where": "Centro di Intra",
+   "sponda": "verbania",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "9-16"
+  },
+  {
+   "day": 0,
+   "town": "Cannobio",
+   "where": "Lungolago",
+   "sponda": "verbania",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lovemaggiore.eu/sitemap-index.xml

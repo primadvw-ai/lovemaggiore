@@ -1,0 +1,99 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Lake Maggiore",
+   "img": "/img/hero-2.jpg",
+   "cat": "barca",
+   "place": "Stresa",
+   "t": {
+    "it": "Lago Maggiore, tour e attività",
+    "de": "Lago Maggiore, Touren und Aktivitäten",
+    "en": "Lake Maggiore, tours and activities"
+   },
+   "s": {
+    "it": "Isole in barca, ville e giardini",
+    "de": "Inseln per Boot, Villen und Gärten",
+    "en": "Islands by boat, villas and gardens"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "de": "1-8 Stunden",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Lake Orta",
+   "img": "/img/gyg-orta.jpg",
+   "cat": "cultura",
+   "place": "Orta San Giulio",
+   "t": {
+    "it": "Il Lago d'Orta",
+    "de": "Der Ortasee",
+    "en": "Lake Orta"
+   },
+   "s": {
+    "it": "Orta San Giulio e l'Isola di San Giulio",
+    "de": "Orta San Giulio und die Insel San Giulio",
+    "en": "Orta San Giulio and San Giulio island"
+   },
+   "dur": {
+    "it": "Mezza giornata",
+    "de": "Halber Tag",
+    "en": "Half day"
+   }
+  },
+  {
+   "q": "Centovalli",
+   "img": "/img/gyg-centovalli.jpg",
+   "cat": "famiglie",
+   "place": "Centovalli",
+   "t": {
+    "it": "Il treno delle Centovalli",
+    "de": "Die Centovalli-Bahn",
+    "en": "The Centovalli railway"
+   },
+   "s": {
+    "it": "Da Domodossola a Locarno tra boschi e ponti",
+    "de": "Von Domodossola nach Locarno über Wälder und Brücken",
+    "en": "From Domodossola to Locarno through woods and over bridges"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Milan",
+   "img": "/img/gyg-milano.jpg",
+   "cat": "cultura",
+   "place": "Milano",
+   "t": {
+    "it": "Milano in giornata",
+    "de": "Mailand an einem Tag",
+    "en": "Milan for the day"
+   },
+   "s": {
+    "it": "Il Duomo, il Cenacolo e i musei",
+    "de": "Der Dom, das Abendmahl und die Museen",
+    "en": "The Duomo, the Last Supper and the museums"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "de": "2-8 Stunden",
+    "en": "2-8 hours"
+   }
+  }
+ ],
+ "places": {
+  "stresa": "Stresa",
+  "isole-borromee": "Isola Bella",
+  "verbania": "Verbania",
+  "arona": "Arona",
+  "cannobio": "Cannobio",
+  "sponda-lombarda": "Angera"
+ }
+}

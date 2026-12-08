@@ -1,0 +1,31 @@
+{
+ "updated": null,
+ "points": [
+  {
+   "id": "stresa",
+   "name": "Stresa",
+   "lat": 45.8847,
+   "lon": 8.5317,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  },
+  {
+   "id": "luino",
+   "name": "Luino",
+   "lat": 46.0006,
+   "lon": 8.74,
+   "temp": null,
+   "code": null,
+   "wind": null,
+   "gust": null,
+   "dir": null,
+   "dirName": "",
+   "time": null
+  }
+ ]
+}

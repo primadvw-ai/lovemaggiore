@@ -1,0 +1,83 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Lago%20Maggiore%22%20OR%20%22Stresa%22%20OR%20%22Verbania%22%20OR%20%22Arona%22%20OR%20%22Cannobio%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Lovemaggiore",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Isole di Luce: Isola Bella e Isola dei Pescatori",
+     "category": "cultura",
+     "start": "2026-12-04",
+     "end": "2027-01-10",
+     "town": "Stresa",
+     "place": "Isola Bella e Isola dei Pescatori",
+     "sponda": "stresa",
+     "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/",
+     "sourceName": "SiViaggia"
+    },
+    {
+     "title": "Isole di Luce: videomapping sulla chiesa dei Santi Gervaso e Protaso",
+     "category": "cultura",
+     "start": "2026-12-04",
+     "end": "2027-01-10",
+     "town": "Baveno",
+     "place": "Santi Gervaso e Protaso",
+     "sponda": "stresa",
+     "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/",
+     "sourceName": "SiViaggia"
+    },
+    {
+     "title": "Isole di Luce: Palazzo Municipale di Pallanza",
+     "category": "cultura",
+     "start": "2026-12-04",
+     "end": "2027-01-10",
+     "town": "Verbania",
+     "place": "Palazzo Municipale, Pallanza",
+     "sponda": "verbania",
+     "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/",
+     "sourceName": "SiViaggia"
+    }
+   ]
+  },
+  {
+   "id": "eventiesagre-vb",
+   "name": "Eventi e Sagre",
+   "type": "jsonld",
+   "url": [
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Piemonte/VB/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Piemonte/NO/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Lombardia/VA/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Piemonte/VB/cit/rilib"
+   ],
+   "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+   "lakeOnly": true,
+   "max": 100
+  }
+ ],
+ "weather": [
+  {
+   "id": "stresa",
+   "name": "Stresa",
+   "lat": 45.8847,
+   "lon": 8.5317
+  },
+  {
+   "id": "luino",
+   "name": "Luino",
+   "lat": 46.0006,
+   "lon": 8.74
+  }
+ ]
+}
