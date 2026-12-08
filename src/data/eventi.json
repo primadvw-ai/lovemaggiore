@@ -1,4 +1,44 @@
 {
- "updated": null,
- "events": []
+ "updated": "2026-12-08T21:44:28.223Z",
+ "events": [
+  {
+   "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
+   "category": "cultura",
+   "title": "Isole di Luce: Isola Bella e Isola dei Pescatori",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "town": "Stresa",
+   "place": "Isola Bella e Isola dei Pescatori",
+   "sponda": "stresa",
+   "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "isole-di-luce-palazzo-municipale-di-pallanza-2026-12-04",
+   "category": "cultura",
+   "title": "Isole di Luce: Palazzo Municipale di Pallanza",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "town": "Verbania",
+   "place": "Palazzo Municipale, Pallanza",
+   "sponda": "verbania",
+   "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "isole-di-luce-videomapping-sulla-chiesa-dei-santi-gervaso-e-protaso-2026-12-04",
+   "category": "cultura",
+   "title": "Isole di Luce: videomapping sulla chiesa dei Santi Gervaso e Protaso",
+   "start": "2026-12-04",
+   "end": "2027-01-10",
+   "town": "Baveno",
+   "place": "Santi Gervaso e Protaso",
+   "sponda": "stresa",
+   "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/",
+   "sourceName": "SiViaggia",
+   "source": "redazione"
+  }
+ ]
 }
