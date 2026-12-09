@@ -30,6 +30,9 @@ export const NOTES: Record<string, Record<Lang, string>> = {
   ghiffa: {"it": "Sola andata, con brevi saliscendi; rientro in battello.", "de": "Einfache Strecke mit kurzem Auf und Ab; Rückfahrt mit dem Schiff.", "en": "One way with short ups and downs; back by ferry."},
   belgirate: {"it": "Sola andata su strada statale; rientro in treno o in battello.", "de": "Einfache Strecke auf der Staatsstraße; Rückfahrt mit Bahn oder Schiff.", "en": "One way on the main road; back by train or ferry."},
   mottarone: {"it": "Strada di montagna aperta al traffico, in parte a pedaggio per le auto. Per ciclisti allenati o in e-bike.", "de": "Bergstraße mit Verkehr, für Autos teils mautpflichtig. Für Trainierte oder mit E-Bike.", "en": "A mountain road open to traffic, partly tolled for cars. For fit riders or e-bikes."},
+  toce: {"it": "Tutto in piano, in gran parte su pista ciclabile. Adatto a tutti. Sola andata.", "de": "Ganz flach, größtenteils auf dem Radweg. Für alle. Einfache Strecke.", "en": "Entirely flat, mostly on a cycle path. For everyone. One way."},
+  cannobio: {"it": "Quasi tutto in piano, ma sulla statale con traffico. Sola andata.", "de": "Fast ganz flach, aber auf der Staatsstraße mit Verkehr. Einfache Strecke.", "en": "Almost entirely flat, but on the main road with traffic. One way."},
+  vergante: {"it": "Anello con una salita di circa 300 metri. Per ciclisti abituati alle salite.", "de": "Runde mit einem Anstieg von etwa 300 Metern. Für Radfahrer mit etwas Bergerfahrung.", "en": "A loop with a climb of about 300 metres. For riders used to some climbing."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));

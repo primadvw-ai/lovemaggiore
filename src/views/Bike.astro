@@ -11,9 +11,9 @@ const T = t(lang);
 const L = (o: Record<Lang, string>) => o[lang];
 const jsonld = crumbs([{ name: 'Lovemaggiore', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
 const intro = L({
-  it: `${routes.length} percorsi sulla sponda piemontese: il lungolago da Stresa a Feriolo, Pallanza, Intra e Ghiffa, la riva da Arona a Belgirate e la grande salita del Mottarone. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
-  de: `${routes.length} Routen am piemontesischen Ufer: die Promenade von Stresa nach Feriolo, Pallanza, Intra und Ghiffa, das Ufer von Arona bis Belgirate und der große Anstieg zum Mottarone. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
-  en: `${routes.length} routes on the Piedmont shore: the lakefront from Stresa to Feriolo, Pallanza, Intra and Ghiffa, the shore from Arona to Belgirate and the great climb to the Mottarone. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+  it: `${routes.length} percorsi sulla sponda piemontese: il lungolago da Stresa a Feriolo, Pallanza e Ghiffa, Arona e Belgirate, la ciclabile del Toce, Cannero e Cannobio, le colline del Vergante e la salita del Mottarone. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
+  de: `${routes.length} Routen am piemontesischen Ufer: die Promenade von Stresa nach Feriolo, Pallanza und Ghiffa, Arona und Belgirate, der Toce-Radweg, Cannero und Cannobio, die Hügel des Vergante und der Anstieg zum Mottarone. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
+  en: `${routes.length} routes on the Piedmont shore: the lakefront from Stresa to Feriolo, Pallanza and Ghiffa, Arona and Belgirate, the Toce cycle path, Cannero and Cannobio, the Vergante hills and the climb to the Mottarone. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
 });
 const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way' }) : ''}`;
 ---
