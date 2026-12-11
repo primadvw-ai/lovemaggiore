@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-10T14:28:04.472Z",
+ "updated": "2026-12-11T08:04:50.220Z",
  "points": [
   {
    "id": "stresa",
    "name": "Stresa",
    "lat": 45.8847,
    "lon": 8.5317,
-   "temp": 8.9,
-   "code": 3,
-   "wind": 0.8,
-   "gust": 4.3,
-   "dir": 153,
-   "dirName": "SE",
-   "time": "2026-12-10T15:15"
+   "temp": 6.6,
+   "code": 1,
+   "wind": 1.8,
+   "gust": 5,
+   "dir": 191,
+   "dirName": "S",
+   "time": "2026-12-11T09:00"
   },
   {
    "id": "luino",
    "name": "Luino",
    "lat": 46.0006,
    "lon": 8.74,
-   "temp": 9.5,
-   "code": 2,
-   "wind": 3.1,
-   "gust": 5.8,
-   "dir": 249,
-   "dirName": "O",
-   "time": "2026-12-10T15:15"
+   "temp": 5.9,
+   "code": 1,
+   "wind": 6.4,
+   "gust": 12.6,
+   "dir": 128,
+   "dirName": "SE",
+   "time": "2026-12-11T09:00"
   }
  ]
 }
