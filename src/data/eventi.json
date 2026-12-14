@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:26:44.233Z",
+ "updated": "2026-12-14T13:48:15.850Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -38,6 +38,19 @@
    "sponda": "stresa",
    "url": "https://siviaggia.it/notizie/isole-di-luce-2026-2027-lago-maggiore-lago-orta/607276/",
    "sourceName": "SiViaggia",
+   "source": "redazione"
+  },
+  {
+   "id": "natale-all-eremo-santa-caterina-del-sasso-aperto-tutti-i-giorni-con-la-santa-mes-2026-12-15",
+   "category": "cultura",
+   "title": "Natale all'Eremo: Santa Caterina del Sasso aperto tutti i giorni, con la Santa Messa alle 18",
+   "start": "2026-12-15",
+   "end": "2027-01-06",
+   "town": "Leggiuno",
+   "place": "Eremo di Santa Caterina del Sasso, ore 9.30-19.30, anche a Natale",
+   "sponda": "lombarda",
+   "url": "https://www.archeologistics.it/servizi-educativi/natale-alleremo-660.html",
+   "sourceName": "Archeologistics",
    "source": "redazione"
   }
  ]
