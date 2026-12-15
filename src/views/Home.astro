@@ -53,7 +53,7 @@ function wxGroup(c?: number) { if (c == null) return 'cloudy'; if (c === 0) retu
 const updated = meteo.updated ? new Date(meteo.updated).toLocaleTimeString(lang, { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' }) : '--:--';
 const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Lovemaggiore', url: 'https://lovemaggiore.eu' + alternates[lang], inLanguage: lang, description: T.claim, publisher: { '@type': 'Organization', name: 'Lovemaggiore' } }, ORG];
 ---
-<Base lang={lang} title={`Lovemaggiore · ${T.claim}`} alternates={alternates} overHero jsonld={jsonld}>
+<Base lang={lang} title={{"it": "Lago Maggiore: cosa fare, esperienze ed eventi · Lovemaggiore", "en": "Lake Maggiore: things to do, events and news · Lovemaggiore", "de": "Lago Maggiore: Erlebnisse, Events und Tipps · Lovemaggiore"}[lang]} alternates={alternates} overHero jsonld={jsonld}>
   <section class="hero" id="hero" aria-label={T.claim}>
     <div class="slides" id="slides" aria-hidden="true">
       {SLIDES.map((s, i) => <div class={`slide${i === 0 ? ' is-active' : ''}`} style={i === 0 ? `background-image:url(${s.img})` : undefined} data-bg={s.img} data-place={s.place[lang]}></div>)}
