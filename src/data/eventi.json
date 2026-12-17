@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:49:37.840Z",
+ "updated": "2026-12-17T09:32:59.140Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -51,6 +51,71 @@
    "sponda": "lombarda",
    "url": "https://www.archeologistics.it/servizi-educativi/natale-alleremo-660.html",
    "sourceName": "Archeologistics",
+   "source": "redazione"
+  },
+  {
+   "id": "natale-al-san-carlone-aperture-straordinarie-della-statua-di-san-carlo-borromeo-2026-12-26",
+   "category": "cultura",
+   "town": "Arona",
+   "sponda": "arona",
+   "url": "https://www.archeologistics.it/",
+   "sourceName": "Archeologistics",
+   "title": "Natale al San Carlone: aperture straordinarie della Statua di San Carlo Borromeo",
+   "start": "2026-12-26",
+   "end": "2027-01-06",
+   "place": "Statua di San Carlo, 26-30 dicembre e 2-5 gennaio ore 10-13 e 14-17; 1 gennaio ore 14-17; 6 gennaio ore 10-14",
+   "source": "redazione"
+  },
+  {
+   "id": "visita-guidata-al-san-carlone-2026-12-26",
+   "category": "cultura",
+   "town": "Arona",
+   "sponda": "arona",
+   "url": "https://www.archeologistics.it/",
+   "sourceName": "Archeologistics",
+   "title": "Visita guidata al San Carlone",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "place": "Statua di San Carlo, ore 14.30",
+   "source": "redazione"
+  },
+  {
+   "id": "visita-guidata-al-san-carlone-2026-12-28",
+   "category": "cultura",
+   "town": "Arona",
+   "sponda": "arona",
+   "url": "https://www.archeologistics.it/",
+   "sourceName": "Archeologistics",
+   "title": "Visita guidata al San Carlone",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "place": "Statua di San Carlo, ore 14.30",
+   "source": "redazione"
+  },
+  {
+   "id": "capodanno-al-san-carlone-cioccolata-calda-degli-alpini-di-arona-2027-01-01",
+   "category": "cultura",
+   "town": "Arona",
+   "sponda": "arona",
+   "url": "https://www.archeologistics.it/",
+   "sourceName": "Archeologistics",
+   "title": "Capodanno al San Carlone: cioccolata calda degli Alpini di Arona",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "place": "Statua di San Carlo, ore 14-17",
+   "source": "redazione"
+  },
+  {
+   "id": "visita-guidata-al-san-carlone-2027-01-04",
+   "category": "cultura",
+   "town": "Arona",
+   "sponda": "arona",
+   "url": "https://www.archeologistics.it/",
+   "sourceName": "Archeologistics",
+   "title": "Visita guidata al San Carlone",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "place": "Statua di San Carlo, ore 14.30",
    "source": "redazione"
   }
  ]
