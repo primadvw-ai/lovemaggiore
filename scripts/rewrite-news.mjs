@@ -132,7 +132,7 @@ Regole:
 - Non citare la fonte nel testo: viene aggiunta in automatico.
 Restituisci titolo, sommario e testo per italiano (it), tedesco (de) e inglese (en), la categoria e la località principale.`,
     `Fonte: ${item.sourceName}\nTitolo originale: ${item.title}\nData: ${item.date}\nLocalità rilevata: ${item.town || 'non indicata'}\n\nTesto della fonte:\n${text}`,
-    4000,
+    8000,
     ARTICLE_SCHEMA,
   );
 }

@@ -12,6 +12,26 @@
  ],
  "events": [
   {
+   "id": "inlombardia",
+   "name": "in-Lombardia",
+   "type": "inlombardia",
+   "origins": [
+    [
+     46.001,
+     8.744
+    ],
+    [
+     45.909,
+     8.62
+    ],
+    [
+     45.774,
+     8.577
+    ]
+   ],
+   "pages": 4
+  },
+  {
    "id": "redazione",
    "name": "Redazione Lovemaggiore",
    "type": "manual",

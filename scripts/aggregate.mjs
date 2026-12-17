@@ -360,6 +360,34 @@ async function fromWeather(points) {
   });
 }
 
+/* ---------- Eventi: in-Lombardia (portale turistico ufficiale della Regione Lombardia) ---------- */
+async function fromInLombardia(src) {
+  const out = [];
+  for (const [lat, lon] of src.origins) {
+    for (let p = 0; p < (src.pages || 4); p++) {
+      const u = `https://www.in-lombardia.it/it/eventi?where=%3A${lat}%2C${lon}&field_posizione_proximity%5Bsource_configuration%5D%5Borigin%5D%5Blat%5D=${lat}&field_posizione_proximity%5Bsource_configuration%5D%5Borigin%5D%5Blon%5D=${lon}&page=${p}`;
+      let html; try { html = await get(u); } catch (e) { log('  pagina non letta', u, e.message); break; }
+      const cards = html.split('<article class="node node--type-evento').slice(1);
+      if (!cards.length) break;
+      for (const raw of cards) {
+        const c = raw.split('</article>')[0];
+        const days = [...c.matchAll(/datetime="(\d{4}-\d{2}-\d{2})/g)].map((m) => m[1]);
+        const title = clean((c.match(/c-card__title">([\s\S]*?)<\/h4>/) || [])[1] || '');
+        const addr = clean((c.match(/address-line1">([^<]*)/) || [])[1] || '');
+        const href = (c.match(/href="([^"]+)"/) || [])[1];
+        if (!title || !days.length) continue;
+        const start = days[0], end = days[days.length - 1];
+        if (end < TODAY) continue;
+        const hit = findTown(addr) || findTown(title);
+        if (!hit) continue;
+        const place = addr.replace(/\b\d{5}\b,?\s*/g, '').replace(/,?\s*\(?\b(CO|LC|VA|SO|BS|BG|VR)\b\)?\s*$/, '').replace(/,\s*$/, '').trim();
+        out.push({ title, start: start < TODAY ? TODAY : start, end, town: hit.t, place, sponda: hit.sponda, url: href ? new URL(href, 'https://www.in-lombardia.it').href : 'https://www.in-lombardia.it/it/eventi', source: src.id, sourceName: src.name });
+      }
+    }
+  }
+  return out;
+}
+
 /* ---------- Esecuzione ---------- */
 async function main() {
   const sources = await readJson('sources.json');
@@ -368,7 +396,7 @@ async function main() {
   const report = [];
 
   // Eventi
-  const runners = { manual: async (src) => (src.items || []).map((e) => ({ ...e, source: src.id, sourceName: e.sourceName || src.name })), opencity: fromOpenCity, municipium: fromMunicipium, sagr: fromSagr, thisisgargnano: fromThisIsGargnano, jsonld: fromJsonLd, visitlakeiseo: fromVisitLakeIseo, plone: fromPlone };
+  const runners = { inlombardia: fromInLombardia, manual: async (src) => (src.items || []).map((e) => ({ ...e, source: src.id, sourceName: e.sourceName || src.name })), opencity: fromOpenCity, municipium: fromMunicipium, sagr: fromSagr, thisisgargnano: fromThisIsGargnano, jsonld: fromJsonLd, visitlakeiseo: fromVisitLakeIseo, plone: fromPlone };
   let events = [];
   for (const src of sources.events) {
     try {
