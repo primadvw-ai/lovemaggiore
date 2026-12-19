@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:09:01.234Z",
+ "updated": "2026-12-19T14:08:36.480Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -166,7 +166,7 @@
    "town": "Sesto Calende",
    "place": "Piazza Garibaldi",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/sesto-calende-il-natale-e-di-casa",
+   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -192,7 +192,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -218,7 +218,7 @@
    "town": "Sesto Calende",
    "place": "Viale Italia, Sesto Calende",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/due-ruote-natale",
+   "url": "https://www.in-lombardia.it/evento/due-ruote-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -244,7 +244,7 @@
    "town": "Maccagno",
    "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/il-sacro-fuoco",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/il-sacro-fuoco",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
