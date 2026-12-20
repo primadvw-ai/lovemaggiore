@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:31:19.663Z",
+ "updated": "2026-12-20T20:03:37.642Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -218,7 +218,7 @@
    "town": "Sesto Calende",
    "place": "Piazza Garibaldi",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/sesto-calende-il-natale-e-di-casa",
+   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -296,7 +296,7 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
