@@ -134,6 +134,17 @@
      "start": "2027-01-04",
      "end": "2027-01-04",
      "place": "Statua di San Carlo, ore 14.30"
+    },
+    {
+     "category": "cultura",
+     "town": "Leggiuno",
+     "sponda": "lombarda",
+     "url": "https://www.archeologistics.it/servizi-educativi/natale-alleremo-660.html",
+     "sourceName": "Archeologistics",
+     "title": "Natale all'Eremo: visita guidata a Santa Caterina del Sasso tra arte, storia e spiritualit\u00e0",
+     "start": "2026-12-25",
+     "end": "2026-12-25",
+     "place": "Eremo di Santa Caterina del Sasso, ore 16.30, a cura di Archeologistics; alle 18 la Santa Messa di Natale"
     }
    ]
   },
