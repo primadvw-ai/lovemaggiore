@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:37:04.649Z",
+ "updated": "2026-12-21T07:49:29.482Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -322,7 +322,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -335,9 +335,22 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "natale-all-eremo-visita-guidata-a-santa-caterina-del-sasso-tra-arte-storia-e-spi-2026-12-25",
+   "category": "cultura",
+   "town": "Leggiuno",
+   "sponda": "lombarda",
+   "url": "https://www.archeologistics.it/servizi-educativi/natale-alleremo-660.html",
+   "sourceName": "Archeologistics",
+   "title": "Natale all'Eremo: visita guidata a Santa Caterina del Sasso tra arte, storia e spiritualità",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "place": "Eremo di Santa Caterina del Sasso, ore 16.30, a cura di Archeologistics; alle 18 la Santa Messa di Natale",
+   "source": "redazione"
   },
   {
    "id": "natale-al-san-carlone-aperture-straordinarie-della-statua-di-san-carlo-borromeo-2026-12-26",
