@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:52:02.216Z",
+ "updated": "2026-12-22T21:27:10.776Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -374,7 +374,7 @@
    "town": "Laveno",
    "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/la-capostipite",
+   "url": "https://www.in-lombardia.it/evento/la-capostipite",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -387,7 +387,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -403,6 +403,32 @@
    "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "la-vigilia-di-natale-sul-lago-a-suna-2026-12-24",
+   "category": "cultura",
+   "title": "La Vigilia di Natale sul lago a Suna",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Verbania",
+   "place": "Suna",
+   "sponda": "verbania",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmNBb1V0UE1OVkVjQUJ1Y1FuUEtvQndMSER2MnpMRXhVdzhrNlFWWWllekUtN2tBeVdWVmMxU0RCSHk5WHllTnM2Yy1qT3VHcEhsTnBRNG9xdGJna2VLX2U0dWxIbk5aZWFIWkI5STFOaEVNSUxvOUlfMkN5djdZRnVTa3EzNXZSWlRvLU4wY3JFNjFYVHhNbDNaLVFfTjhZNnh4OXFZMA?oc=5",
+   "source": "notizie",
+   "sourceName": "Eco Risveglio"
+  },
+  {
+   "id": "presepe-sommerso-di-laveno-i-sub-portano-gesu-bambino-2026-12-24",
+   "category": "famiglie",
+   "title": "Presepe sommerso di Laveno: i sub portano Gesù Bambino",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Laveno",
+   "place": "Presepe subacqueo nel Lago Maggiore, la notte di Natale",
+   "sponda": "lombarda",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3pEVlVOX1phOG1OM2VnaWpIOW1rb1k0ZFFxQm02a1hsNnJDam4zUmJ0TjhZS2FxYjlfWGNLOHZsUEtib3VONm5PVUh0TkdibkQ1OEhYdTY1Z1I0bm9TYnRXblc3eWNVV3hPaDU5X0FSTTcyM3VCRW5CeFlBeTdjZTdya3pMUzVCeDFRVUFOTF9GbHpyS3YzV2VpeWl3TWJXSHRocEJiallaZE9ub2UxS2kzV1JOZVJCMnBmeFhoWWlhTVljY3lBc2x1WlQ5My11X052czY1ZU15d1ZhSHVPa0ZEbGt4QlVfaGdpdFBVajV5MGNJRDAtc2RB?oc=5",
+   "source": "notizie",
+   "sourceName": "Ilmeteo.net"
   },
   {
    "id": "natale-all-eremo-visita-guidata-a-santa-caterina-del-sasso-tra-arte-storia-e-spi-2026-12-25",

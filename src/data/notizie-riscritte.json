@@ -1091,9 +1091,50 @@
    "title": "Nedved sceglie la sponda lombarda del Lago Maggiore: villa da sogno a Leggiuno per l’ex Juve",
    "day": "2026-12-22",
    "slug": "leggiuno-pavel-nedved-punta-sul-lago-maggiore-per-la-sua-nuova-villa"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGJTZkJTVTkwelZRMmg1Z2RZUWlVcXc4ZkNkUFhXRlpGb0hVNTk1T1dCQ0FuOTR2cGhxNUtLeGxfd2RyaUtyemNzdVd0Q0dZSlpORDdNamxNWFQwR2lLZHhkc1EtUlllaGtUemZ2SjduOE1jT2haRXBjWHBFWFhjdFprbS0yY2piODZ2MHJfRkZDZGl5b0FZWVVtZEROcmxT?oc=5",
+   "title": "Due milioni ad Arona, 300 mila euro a Valdengo, così i sindaci-parlamentari premiano le loro città",
+   "day": "2026-12-22",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04a1RvY1VGajNaWDA3cnlhbG5Xb2s2SnBEVzFNNDAxM2lGU0k4OFVFNFM4dHJUT3kzYTNVVzlmY2ZpS01nMnR5TnVQS2dxaHJqMVpDUmpLc29PMDQ?oc=5",
+   "title": "Gusmeroli e la legge mancia. Due milioni per la sua Arona",
+   "day": "2026-12-22",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3pEVlVOX1phOG1OM2VnaWpIOW1rb1k0ZFFxQm02a1hsNnJDam4zUmJ0TjhZS2FxYjlfWGNLOHZsUEtib3VONm5PVUh0TkdibkQ1OEhYdTY1Z1I0bm9TYnRXblc3eWNVV3hPaDU5X0FSTTcyM3VCRW5CeFlBeTdjZTdya3pMUzVCeDFRVUFOTF9GbHpyS3YzV2VpeWl3TWJXSHRocEJiallaZE9ub2UxS2kzV1JOZVJCMnBmeFhoWWlhTVljY3lBc2x1WlQ5My11X052czY1ZU15d1ZhSHVPa0ZEbGt4QlVfaGdpdFBVajV5MGNJRDAtc2RB?oc=5",
+   "title": "Nel Lago Maggiore c’è un presepe sott’acqua: la notte di Natale i sub portano Gesù Bambino tra le 42 statue di Laveno",
+   "day": "2026-12-22",
+   "slug": "laveno-a-natale-il-presepe-si-ammira-sul-fondo-del-lago"
   }
  ],
- "events": [],
+ "events": [
+  {
+   "title": "Presepe sommerso di Laveno: i sub portano Gesù Bambino",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Laveno",
+   "place": "Presepe subacqueo nel Lago Maggiore, la notte di Natale",
+   "sponda": "lombarda",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3pEVlVOX1phOG1OM2VnaWpIOW1rb1k0ZFFxQm02a1hsNnJDam4zUmJ0TjhZS2FxYjlfWGNLOHZsUEtib3VONm5PVUh0TkdibkQ1OEhYdTY1Z1I0bm9TYnRXblc3eWNVV3hPaDU5X0FSTTcyM3VCRW5CeFlBeTdjZTdya3pMUzVCeDFRVUFOTF9GbHpyS3YzV2VpeWl3TWJXSHRocEJiallaZE9ub2UxS2kzV1JOZVJCMnBmeFhoWWlhTVljY3lBc2x1WlQ5My11X052czY1ZU15d1ZhSHVPa0ZEbGt4QlVfaGdpdFBVajV5MGNJRDAtc2RB?oc=5",
+   "source": "notizie",
+   "sourceName": "Ilmeteo.net"
+  },
+  {
+   "title": "La Vigilia di Natale sul lago a Suna",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Verbania",
+   "place": "Suna",
+   "sponda": "verbania",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmNBb1V0UE1OVkVjQUJ1Y1FuUEtvQndMSER2MnpMRXhVdzhrNlFWWWllekUtN2tBeVdWVmMxU0RCSHk5WHllTnM2Yy1qT3VHcEhsTnBRNG9xdGJna2VLX2U0dWxIbk5aZWFIWkI5STFOaEVNSUxvOUlfMkN5djdZRnVTa3EzNXZSWlRvLU4wY3JFNjFYVHhNbDNaLVFfTjhZNnh4OXFZMA?oc=5",
+   "source": "notizie",
+   "sourceName": "Eco Risveglio"
+  }
+ ],
  "evSeen": [
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UaG9hLU9XOWh1RzR2dnZLeTNsV3NseExSOFlVUlB2cEVaRHN3eG53RVVZYU1zaU5TQWdwSWcwN3ZtVUxCLVM0OUtJMDY3NjFQT01YbWxsNnB1UUVZcFE1R1B3VExUZnZwcnl3SFZaeVFqMUJF?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWjN3eG1NYTJwREN0VWpaTXkwOUtiUE43RjB2UFZ5U3dneW9HdHB4ZzhzeWNyWnN6QVowZ3ZjLVFnVjZyUTJtVk9FRVRYREtCaUc0dW9kZG13cTBvN1l3Yl9tcmNWalFPZFZ0dmJlemx0c2ROWmlZd0RvOVB5WjlRNjVB?oc=5",
@@ -1232,6 +1273,11 @@
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGM1bExSZTdKT2VwaXFtWC1pczE0YnphQmlXVVRBOEc3YU1neWlXcGZYQmlCUUJvWU40ZlFBUmZnMERVcldDVjlLQ2hwNGtVVFd1VHJUclZQWWoybnRuSFgzSWY3ZHBUZTFxQTQtYmZkd3ZyZHVNbktoTnRSSVpHV3hIN1YwNGY5ZlZaNDBXcW54Q3NZS29xRkJsQ0ZKQTlEU3ZhRzR2QnBNTnNiZm5kM0tKUkVSdzFHSnd0Qg?oc=5",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMnFPMVhXaWplVnF6cHNFSGZhRjN4TGF5SmwzTzJaeGlsYXBaa21NUHNKZzRDNUpHUFN6RjdUUF9kQ2tjVlZuV29HalRJTFZnWDBDUFlyZmF5d3BBZmc2Yjl3NnFYUVlCV3JEcDUta1Zfell1VW8xNmUwX0VRMGVZSmh4YU9JcFhzWWRuU1ZfRHNmTGIxZEwxVXY1UTZJUHZtWmIySXVB?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rYXN6MVg1UzN1QXdaOGpfNWVYRVJLWkhtRFA3UU1XUDZjOEotWWJRWGtrMjN6eFlXVlV2R2ZFVHRVQml0aVYtenJVTnQ2MG55ZmtpX0Z5Y21OZFZzcjJEWVlrRlVmLWFqN1pvVXZJTlZHTkhzTjlxOGRLTEVQMWPSAYABQVVfeXFMT0RidnRKdFpVUFlpUnh5emVjM09SOGF6WWxYQ0lLWnN5YW4xUmVCWkZvNUdxMTMzSmNFeUdRWGZRb0huNWVieDNBMlE2WVA5XzRmTXNHZ3ltZ3liUjEzdktzV0c3NlhWblVmRlNsOXB2ZnN4VHlDWmtFSGF5Tm0xcG8?oc=5",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlhkNGIwUWFiTDZDblg1bkRVVlZUM29tOTN0R1hWZkYxRlVOM2NpUVNLOU1ZVEI3eFZvNl94R1NaWlpHdE1reUcwVzJNTGplT1VkaDhUZHFFelNlMVdHaGh5a2E4SlRvUDlKUXpNS0dKM2lXLU40QVd6SVl5Y1VjMVkwdHI3VTNDaEw4ZGt30gGPAUFVX3lxTE0wVWZzcExoV2Ixa3V4UEppbF9IWFAzZUJ6X0x3M0Y5dHR2YkNxbjh3aTJQSDl5aWdjM1AxVUZKSGZKVGFqam9mdjhPT2tFcE1vb0szYzBiOGtILVVYY2phZmMtU2JoeUVOaFNrRDVqdnlLSlZaRkUzRk5KNy1vMlpaRDFraXVmTFdMRHd6Yjdr?oc=5"
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlhkNGIwUWFiTDZDblg1bkRVVlZUM29tOTN0R1hWZkYxRlVOM2NpUVNLOU1ZVEI3eFZvNl94R1NaWlpHdE1reUcwVzJNTGplT1VkaDhUZHFFelNlMVdHaGh5a2E4SlRvUDlKUXpNS0dKM2lXLU40QVd6SVl5Y1VjMVkwdHI3VTNDaEw4ZGt30gGPAUFVX3lxTE0wVWZzcExoV2Ixa3V4UEppbF9IWFAzZUJ6X0x3M0Y5dHR2YkNxbjh3aTJQSDl5aWdjM1AxVUZKSGZKVGFqam9mdjhPT2tFcE1vb0szYzBiOGtILVVYY2phZmMtU2JoeUVOaFNrRDVqdnlLSlZaRkUzRk5KNy1vMlpaRDFraXVmTFdMRHd6Yjdr?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGJTZkJTVTkwelZRMmg1Z2RZUWlVcXc4ZkNkUFhXRlpGb0hVNTk1T1dCQ0FuOTR2cGhxNUtLeGxfd2RyaUtyemNzdVd0Q0dZSlpORDdNamxNWFQwR2lLZHhkc1EtUlllaGtUemZ2SjduOE1jT2haRXBjWHBFWFhjdFprbS0yY2piODZ2MHJfRkZDZGl5b0FZWVVtZEROcmxT?oc=5",
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3pEVlVOX1phOG1OM2VnaWpIOW1rb1k0ZFFxQm02a1hsNnJDam4zUmJ0TjhZS2FxYjlfWGNLOHZsUEtib3VONm5PVUh0TkdibkQ1OEhYdTY1Z1I0bm9TYnRXblc3eWNVV3hPaDU5X0FSTTcyM3VCRW5CeFlBeTdjZTdya3pMUzVCeDFRVUFOTF9GbHpyS3YzV2VpeWl3TWJXSHRocEJiallaZE9ub2UxS2kzV1JOZVJCMnBmeFhoWWlhTVljY3lBc2x1WlQ5My11X052czY1ZU15d1ZhSHVPa0ZEbGt4QlVfaGdpdFBVajV5MGNJRDAtc2RB?oc=5",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04a1RvY1VGajNaWDA3cnlhbG5Xb2s2SnBEVzFNNDAxM2lGU0k4OFVFNFM4dHJUT3kzYTNVVzlmY2ZpS01nMnR5TnVQS2dxaHJqMVpDUmpLc29PMDQ?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmNBb1V0UE1OVkVjQUJ1Y1FuUEtvQndMSER2MnpMRXhVdzhrNlFWWWllekUtN2tBeVdWVmMxU0RCSHk5WHllTnM2Yy1qT3VHcEhsTnBRNG9xdGJna2VLX2U0dWxIbk5aZWFIWkI5STFOaEVNSUxvOUlfMkN5djdZRnVTa3EzNXZSWlRvLU4wY3JFNjFYVHhNbDNaLVFfTjhZNnh4OXFZMA?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMnh2NVJ6S1A4bE56eE1UR0ZhbkNfZ2NpeEZ2TzFNUmFuaTZqRTJUcmI2aTRudDVQZkNlYmVjTWlHOXdXcHJSRjQ4ckhieUpVN2FUQmwwM25VNGFQNlR2czJlVW1ISk1lU0RaMWpVa1hWMFliU2NKTVJaZ3ViUHJheVllUGUwbFZPVGhEUmMwM0hld241dnZfWkNGTGxDQ2N20gGiAUFVX3lxTFBBREZfaGF4Rk5WT2xMbTVjYlpRWElfeXJEcl83c0NwMVdmMzk5RGYtZDA5UTFLN1ViaFNUaUY5ZV9mMmZFYldTSVJ6Smw2T0tnY0w3eERhZzh4VW5Rb3pPQXZBQkwzY1pyajFfMm5YTUkxQmRPZVBqU1lYdXJvSXpIWWVnUkw4UTlwOVZzMjY0M0VOU3NxSHoyZlVIbVlEVnVGQQ?oc=5"
  ]
 }
