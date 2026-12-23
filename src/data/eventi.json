@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:42:16.883Z",
+ "updated": "2026-12-23T15:47:26.307Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -426,7 +426,7 @@
    "town": "Maccagno",
    "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/il-sacro-fuoco",
+   "url": "https://www.in-lombardia.it/evento/il-sacro-fuoco",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -439,7 +439,7 @@
    "town": "Laveno",
    "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/la-capostipite",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/la-capostipite",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -452,7 +452,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -465,7 +465,7 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -494,6 +494,19 @@
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3pEVlVOX1phOG1OM2VnaWpIOW1rb1k0ZFFxQm02a1hsNnJDam4zUmJ0TjhZS2FxYjlfWGNLOHZsUEtib3VONm5PVUh0TkdibkQ1OEhYdTY1Z1I0bm9TYnRXblc3eWNVV3hPaDU5X0FSTTcyM3VCRW5CeFlBeTdjZTdya3pMUzVCeDFRVUFOTF9GbHpyS3YzV2VpeWl3TWJXSHRocEJiallaZE9ub2UxS2kzV1JOZVJCMnBmeFhoWWlhTVljY3lBc2x1WlQ5My11X052czY1ZU15d1ZhSHVPa0ZEbGt4QlVfaGdpdFBVajV5MGNJRDAtc2RB?oc=5",
    "source": "notizie",
    "sourceName": "Ilmeteo.net"
+  },
+  {
+   "id": "vigilia-al-san-carlone-in-bicicletta-2026-12-24",
+   "category": "altro",
+   "title": "Vigilia al San Carlone in bicicletta",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Arona",
+   "place": "San Carlone",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRy1DM0xCQzhlcGxDOXNINmxLbUIzYVN5Qm1kdXZ5UjJ3ZUJJZ21mWG9VOU5Yb2drT3BXc3k0TEVvcG5hZkFuNzIzSHBSaFN0VEZkOF9fZTFMa21kbzJGeFhkT1cwMVk5VS1DeFJ0LU9DRE1rZjd6OElBMzlzc0luMnVJZ2x0emxQWE85WHZPazV1ME5YLTlMXzlQNmY?oc=5",
+   "source": "notizie",
+   "sourceName": "Rete55"
   },
   {
    "id": "natale-all-eremo-visita-guidata-a-santa-caterina-del-sasso-tra-arte-storia-e-spi-2026-12-25",

@@ -1145,6 +1145,30 @@
    "title": "Vigilia di Natale in bicicletta: tutti in sella ad Arona",
    "day": "2026-12-23",
    "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDY1Q2VUZmlOOW1uQkZ6OW9YQlZSZXlwSUMzWHVqVDFXT2RxaTczSFlkeTN0TFY4dkJ2cGMwNkJkVUtGWTZuZ0pRc1BLOVM3cERiV0VybXM3Ymg4UXpKWU13TzlCNmtrNmpjcTdYMkd1OVIxVzZVM0pEQWFFMUhDcGdxQjI3TWFrNm1rOWxqc1ByUnlZZ3R5ZEN3MmFXZHpMcXRxTTlHNzQtbWwzM09jMktFZTQ?oc=5",
+   "title": "La Finanziaria e quei soldi dati ad Arona che fanno discutere",
+   "day": "2026-12-23",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGkxQllqMllqeFN5Y0hsOUhwSHNzZldOc01QSEh4VHpIaWxnUmlvYVNyRE56blVGUVh2R3JJVmN1VTlTOHExZ21nTU45SV96YVhkY2xjUjlXbDJ3YVpXNk1Ydy1zbXNmV3JudmdncWE1NEpKalFHYXFIdlJQSFdiUkdoWmxsVXdBVFdsLTM3ZFU3YW11Y29LYWtyYmpOcTFfekZKMXhEb19HT05RT0haVw?oc=5",
+   "title": "Verbania, voto unanime per salvaguardare il Tribunale",
+   "day": "2026-12-23",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkRramZIU09IZmRGVHptbWJHRnAzTVU1MmNHcXYzN1hBT1dVM1hhR3RaUEJScFRHYy1oUzVHQm5kZUhuQ0o1QUNoSXZqNnlJOHhZZlVSWkdxanlBWk84V2ZyQUJoV0E1QnY1NFBra2JTb3V1b1haZ19ST251alVBVWlB?oc=5",
+   "title": "Cannobio, intesa quinquennale per la Casa della Salute",
+   "day": "2026-12-23",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXM2SGtGdlllRG4tSEdGUklTeFEtX3BOTFpSaGhrUmhqVGxmQmYxOTh0cC12SmN4elhLLWl2WTNvQXluNG5mMFk3MkNuYVJ5SUsyNmlsLUpObHVvVG81R0lZaGJ2S2V1S1NTOTFYNlVVMlVhNlVGVnAxNDd6dnNSYkVLZlljSWw2RC1uUHY5alY5SFZrQ25GbDBfdjNXTi1vOWM2cg?oc=5",
+   "title": "Arona: apertura straordinaria del San Carlone negli ultimi giorni di dicembre e per le festività",
+   "day": "2026-12-23",
+   "slug": "feste-ad-arona-il-san-carlone-si-visita-anche-a-fine-dicembre"
   }
  ],
  "events": [
@@ -1169,6 +1193,17 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmNBb1V0UE1OVkVjQUJ1Y1FuUEtvQndMSER2MnpMRXhVdzhrNlFWWWllekUtN2tBeVdWVmMxU0RCSHk5WHllTnM2Yy1qT3VHcEhsTnBRNG9xdGJna2VLX2U0dWxIbk5aZWFIWkI5STFOaEVNSUxvOUlfMkN5djdZRnVTa3EzNXZSWlRvLU4wY3JFNjFYVHhNbDNaLVFfTjhZNnh4OXFZMA?oc=5",
    "source": "notizie",
    "sourceName": "Eco Risveglio"
+  },
+  {
+   "title": "Vigilia al San Carlone in bicicletta",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "town": "Arona",
+   "place": "San Carlone",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRy1DM0xCQzhlcGxDOXNINmxLbUIzYVN5Qm1kdXZ5UjJ3ZUJJZ21mWG9VOU5Yb2drT3BXc3k0TEVvcG5hZkFuNzIzSHBSaFN0VEZkOF9fZTFMa21kbzJGeFhkT1cwMVk5VS1DeFJ0LU9DRE1rZjd6OElBMzlzc0luMnVJZ2x0emxQWE85WHZPazV1ME5YLTlMXzlQNmY?oc=5",
+   "source": "notizie",
+   "sourceName": "Rete55"
   }
  ],
  "evSeen": [
@@ -1321,6 +1356,13 @@
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGtZRlZFN2NUT2Rma1BFREdZanROVmpqc3BucWVDd1ZQZ3g2LXYydEthQmRnVUd3NzNfa3BTM1Z1TXJiZER1RF9BLVJVT0FoR0M3cTh5bHIzV1pCMS1rNFNlLUtyMVhUdTBHTF9maVB6Mmk0elNrSXRVNUI5UktoQktTbHhSRGNfY2pQUkVaWkNubDlFUFlBZ0RUR1ZvR0RCMHo4MHdWcXhzY3FFYldJWnVOYTVGU1UtMkJGa1FWTndzNjdRdFZuaWREdWpwTjJzNlRpWmppdGxZZ05rdkl3?oc=5",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGNWWGZnY1JrZk9uWWN1WmIwWUxJR2w2WThLWDRUdWNnMS1vOVBHdnlxZjhfamhLdUdLUXFiY1NYYXVEX1NhbmVJWDNQRXZNM0MwVEtBRGE2YmpkcUU3ekNpSXRTSkJDV21zd0VSNmF0bUNhSWNBbkduX0l2cGJNNUdPcUhGZUxD?oc=5",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHZqRllVWkwtdktJdWZRcWJPY2wtQUZXdTQ2TmRpTkR6VGM5QloxZ3JqVGx6cFFIYk5uQlJ5V2ZDU3doM0REcHJyUEhoa19QZnl3cGlwWTY2MElMR2wwUloweWI3T0ZSYnRrb0pSOVV2a3R4YnJqVVE1MEZqSC00c292YjFfeWc?oc=5",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHliaFZfVGxNQjByRXlaZzFGVE82bEw0eVdsWkZpTmN5WUlXY3dfOW05WVZoaEV5b056M3dsNzBRaDBUMTUxRDdBaFJIU3QzdEY0ZDdsTUtXdk54VkpCTElIajhVeHdRaV9BaXpZWHF1bXVTZ19WSTdvYnBVRnJYelJMRXFkM3o2aUpzaDlEV1BWRWlOdjFraDJvQXJfLXlUMFJpM3JEbHpPeHlnZmVxNWZHUVh2VXo2bUhWaA?oc=5"
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHliaFZfVGxNQjByRXlaZzFGVE82bEw0eVdsWkZpTmN5WUlXY3dfOW05WVZoaEV5b056M3dsNzBRaDBUMTUxRDdBaFJIU3QzdEY0ZDdsTUtXdk54VkpCTElIajhVeHdRaV9BaXpZWHF1bXVTZ19WSTdvYnBVRnJYelJMRXFkM3o2aUpzaDlEV1BWRWlOdjFraDJvQXJfLXlUMFJpM3JEbHpPeHlnZmVxNWZHUVh2VXo2bUhWaA?oc=5",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXlfYktlVXdmN3hROHZBZDl0QndpSi12SURGRFJnTlFKYjBueUZ4VDNxVmlBdzJhUGh2Qm8wVXZ4RjI0cHcyWk9aN1c4N3M5WkEycG1MS0lCZVZBQ1JBUXlFRFBYNTRnb29wWGpmTmF5RHNKTFlTN0FQS2ktbVRwamhSYlhXT0I5TDE2RG8zS1BOQ0U0VGRVTzA3Z0dDSmh0cEY0NDFwVUcyOGVqc2RfdWY3dWljbFI2U1NVNzd6Znk?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDY1Q2VUZmlOOW1uQkZ6OW9YQlZSZXlwSUMzWHVqVDFXT2RxaTczSFlkeTN0TFY4dkJ2cGMwNkJkVUtGWTZuZ0pRc1BLOVM3cERiV0VybXM3Ymg4UXpKWU13TzlCNmtrNmpjcTdYMkd1OVIxVzZVM0pEQWFFMUhDcGdxQjI3TWFrNm1rOWxqc1ByUnlZZ3R5ZEN3MmFXZHpMcXRxTTlHNzQtbWwzM09jMktFZTQ?oc=5",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGkxQllqMllqeFN5Y0hsOUhwSHNzZldOc01QSEh4VHpIaWxnUmlvYVNyRE56blVGUVh2R3JJVmN1VTlTOHExZ21nTU45SV96YVhkY2xjUjlXbDJ3YVpXNk1Ydy1zbXNmV3JudmdncWE1NEpKalFHYXFIdlJQSFdiUkdoWmxsVXdBVFdsLTM3ZFU3YW11Y29LYWtyYmpOcTFfekZKMXhEb19HT05RT0haVw?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRy1DM0xCQzhlcGxDOXNINmxLbUIzYVN5Qm1kdXZ5UjJ3ZUJJZ21mWG9VOU5Yb2drT3BXc3k0TEVvcG5hZkFuNzIzSHBSaFN0VEZkOF9fZTFMa21kbzJGeFhkT1cwMVk5VS1DeFJ0LU9DRE1rZjd6OElBMzlzc0luMnVJZ2x0emxQWE85WHZPazV1ME5YLTlMXzlQNmY?oc=5",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXM2SGtGdlllRG4tSEdGUklTeFEtX3BOTFpSaGhrUmhqVGxmQmYxOTh0cC12SmN4elhLLWl2WTNvQXluNG5mMFk3MkNuYVJ5SUsyNmlsLUpObHVvVG81R0lZaGJ2S2V1S1NTOTFYNlVVMlVhNlVGVnAxNDd6dnNSYkVLZlljSWw2RC1uUHY5alY5SFZrQ25GbDBfdjNXTi1vOWM2cg?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkRramZIU09IZmRGVHptbWJHRnAzTVU1MmNHcXYzN1hBT1dVM1hhR3RaUEJScFRHYy1oUzVHQm5kZUhuQ0o1QUNoSXZqNnlJOHhZZlVSWkdxanlBWk84V2ZyQUJoV0E1QnY1NFBra2JTb3V1b1haZ19ST251alVBVWlB?oc=5",
+  "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWGJRaG9lYXIydk5TZEFPRlcteDJJMVZlOUx2aVhuMkhXT1l0SVdNaDBpRXdXdHVQbkxia2x2Q1JsUHowSmhaUjN0OW4ya2J0VmdCQTlhc1BJWlVJYnN6aTNLZXdVUWlfYUZPdDd3V2R2TzhMZ1pNc2pvWXgwUmVVUjZselBpZk1wZ195amhjWmNveUpmTEh4NVhHaWlLcm1iWEttbzQ0bzRzdVZuY0VoRlhLUzcycGwxekVWTzNjWW0xdWxfWDllclNjX2NNZGZNaXZQX25vREt2ekxwdThCUzZaTFFoV1Z6cHFuc2lXTnRPT2VSdjBNRnhPN2dUSWlqenc?oc=5"
  ]
 }
