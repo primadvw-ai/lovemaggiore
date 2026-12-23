@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:27:10.776Z",
+ "updated": "2026-12-23T05:58:33.807Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -401,6 +401,71 @@
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
    "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-23",
+   "category": "altro",
+   "title": "A Sesto Calende il Natale è di casa",
+   "start": "2026-12-23",
+   "end": "2026-12-24",
+   "town": "Sesto Calende",
+   "place": "Piazza Garibaldi",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "il-sacro-fuoco-2026-12-23",
+   "category": "altro",
+   "title": "Il Sacro Fuoco",
+   "start": "2026-12-23",
+   "end": "2027-03-29",
+   "town": "Maccagno",
+   "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/evento/il-sacro-fuoco",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "la-capostipite-2026-12-23",
+   "category": "altro",
+   "title": "La Capostipite",
+   "start": "2026-12-23",
+   "end": "2027-01-10",
+   "town": "Laveno",
+   "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/evento/la-capostipite",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "lucine-di-natale-2026-12-23",
+   "category": "altro",
+   "title": "Lucine di Natale",
+   "start": "2026-12-23",
+   "end": "2027-01-06",
+   "town": "Leggiuno",
+   "place": "Leggiuno",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/lucine-di-natale",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "presepe-sommerso-a-laveno-mombello-2026-12-23",
+   "category": "altro",
+   "title": "Presepe Sommerso a Laveno Mombello",
+   "start": "2026-12-23",
+   "end": "2027-01-09",
+   "town": "Laveno",
+   "place": "Piazza Caduti del Lavoro, Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
