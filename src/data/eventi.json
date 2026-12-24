@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:00:14.305Z",
+ "updated": "2026-12-24T15:42:09.408Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -491,7 +491,7 @@
    "town": "Maccagno",
    "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/il-sacro-fuoco",
+   "url": "https://www.in-lombardia.it/evento/il-sacro-fuoco",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -530,7 +530,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -543,7 +543,7 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
