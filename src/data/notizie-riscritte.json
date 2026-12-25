@@ -1241,43 +1241,27 @@
    "title": "Cannobio, raccolta solidale per gli animali",
    "day": "2026-12-24",
    "slug": "un-aiuto-per-gli-animali-a-cannobio-parte-la-solidarieta"
-  }
- ],
- "events": [
-  {
-   "title": "Presepe sommerso di Laveno: i sub portano Gesù Bambino",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Laveno",
-   "place": "Presepe subacqueo nel Lago Maggiore, la notte di Natale",
-   "sponda": "lombarda",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3pEVlVOX1phOG1OM2VnaWpIOW1rb1k0ZFFxQm02a1hsNnJDam4zUmJ0TjhZS2FxYjlfWGNLOHZsUEtib3VONm5PVUh0TkdibkQ1OEhYdTY1Z1I0bm9TYnRXblc3eWNVV3hPaDU5X0FSTTcyM3VCRW5CeFlBeTdjZTdya3pMUzVCeDFRVUFOTF9GbHpyS3YzV2VpeWl3TWJXSHRocEJiallaZE9ub2UxS2kzV1JOZVJCMnBmeFhoWWlhTVljY3lBc2x1WlQ5My11X052czY1ZU15d1ZhSHVPa0ZEbGt4QlVfaGdpdFBVajV5MGNJRDAtc2RB?oc=5",
-   "source": "notizie",
-   "sourceName": "Ilmeteo.net"
   },
   {
-   "title": "La Vigilia di Natale sul lago a Suna",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Verbania",
-   "place": "Suna",
-   "sponda": "verbania",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmNBb1V0UE1OVkVjQUJ1Y1FuUEtvQndMSER2MnpMRXhVdzhrNlFWWWllekUtN2tBeVdWVmMxU0RCSHk5WHllTnM2Yy1qT3VHcEhsTnBRNG9xdGJna2VLX2U0dWxIbk5aZWFIWkI5STFOaEVNSUxvOUlfMkN5djdZRnVTa3EzNXZSWlRvLU4wY3JFNjFYVHhNbDNaLVFfTjhZNnh4OXFZMA?oc=5",
-   "source": "notizie",
-   "sourceName": "Eco Risveglio"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejBNRWljOWl5dVZqVUFDVzVrRjFqWWFFRUgzVWlzN1JreFZ5RUNHUjMxcS1EY1BQc3JNbkZRUFJtb1BMYUMzNFFYLVgyRTBSd3VqOXdCTGF0a3N5OVlVX0wtZC1saGVmTHMwSTdxaFVIQ3plREt0b2FHelh5a2FNNHljMktWUHlaRFYzcU1rNGFPSXR2WVFvUkpvTm9hdmJ1clpRa2xDLURfbGNaeXoyTWpsZVRxNTVtZzJDbjNoaEF5VlF3d2c?oc=5",
+   "title": "Verbania, manca personale: la farmacia comunale chiude un giorno a settimana",
+   "day": "2026-12-25",
+   "skipped": true
   },
   {
-   "title": "Vigilia al San Carlone in bicicletta",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Arona",
-   "place": "San Carlone",
-   "sponda": "arona",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRy1DM0xCQzhlcGxDOXNINmxLbUIzYVN5Qm1kdXZ5UjJ3ZUJJZ21mWG9VOU5Yb2drT3BXc3k0TEVvcG5hZkFuNzIzSHBSaFN0VEZkOF9fZTFMa21kbzJGeFhkT1cwMVk5VS1DeFJ0LU9DRE1rZjd6OElBMzlzc0luMnVJZ2x0emxQWE85WHZPazV1ME5YLTlMXzlQNmY?oc=5",
-   "source": "notizie",
-   "sourceName": "Rete55"
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2kyMXk5cXYydXBGVEI2R1lWQ2dkdDFqZTRzSnhTMmstdWZiUGo1eWQ1QkZHOFBoSkhpX2xhNEFVd2k3QmQ2dVBJRnFoWmNUZWdVRHRveDhEMm5HekpKQzNOdUFLS0FYWDRCOVZqM3hveXlKcDlXRHdIM3Y0UmJRckx2eExXLTVtUklZT1VYdFpVNWo5U0VfWUw4cDFwZUJaSHhyZThtbHpkSEpVQzJaOUxmcw?oc=5",
+   "title": "Arona, il San Carlone riapre per le festività natalizie: visite panoramiche sul Lago Maggiore",
+   "day": "2026-12-25",
+   "slug": "natale-ad-arona-si-torna-a-visitare-il-san-carlone"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFhXOHNOcnJTY1ptNXZNZjFlRnMwc0piMFZVTDZjZmtfXzBtLWoyWENSMEw5ODJlSFV4aWlCZFFpcFN1MVE3YjFQUkJ6QmpMSkVJc0FEQmhSVFQ2YkNCQk9JMU0xeUhKQ0xZUl9iYXh0SzQzNXVzQThPVnh1b2cxVndHdktSY1pkNEdJZm5WbVlMSWNBZk5MVHBwSi1BMEx6OHdjWlVkWG9qbXc?oc=5",
+   "title": "Dal Lago Maggiore alle valli: il Vco promuove il gusto",
+   "day": "2026-12-25",
+   "slug": "sapori-del-vco-un-invito-a-scoprire-lago-e-montagne"
   }
  ],
+ "events": [],
  "evSeen": [
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UaG9hLU9XOWh1RzR2dnZLeTNsV3NseExSOFlVUlB2cEVaRHN3eG53RVVZYU1zaU5TQWdwSWcwN3ZtVUxCLVM0OUtJMDY3NjFQT01YbWxsNnB1UUVZcFE1R1B3VExUZnZwcnl3SFZaeVFqMUJF?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWjN3eG1NYTJwREN0VWpaTXkwOUtiUE43RjB2UFZ5U3dneW9HdHB4ZzhzeWNyWnN6QVowZ3ZjLVFnVjZyUTJtVk9FRVRYREtCaUc0dW9kZG13cTBvN1l3Yl9tcmNWalFPZFZ0dmJlemx0c2ROWmlZd0RvOVB5WjlRNjVB?oc=5",
@@ -1462,6 +1446,10 @@
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUxrNW5SUEdzU3ZMbWNib193azYwd3V5SEkyRHZ2dGs0dXhBeVNMcHhVdmVCRWVhT2tseFZ2MXp0c2VnNW5Mc3VHZmNLYTJkd2ROMXJIeHdYUzM0UTkwZzhoYTZfdDJsZ1NxVTNlcEVqdnNDSDl0S2U4dllkRHRRWGQwUnU5bEdLMDdfT0VHY2d4ZTlZTkxKLTBuXzFCYnQxTFNhS3VTcXE?oc=5",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1RGS3Z0a2thTEZmX2ZXZkVpX2MtRTBFdTNMVUs1RVd2NDBjbU41UUs3VmFOVnN2RkdJdUJEZlZ6UnppYUwzV3JXZHh1M2VmV2QyYlNRYk5vanFfc3AtVTJfUTQ3UGh4azVVN010RzlrSVlHRl9pdUpDNkpzdkVKdFFoak5HSDM5V3Y0N25OVlNvNUgwZjR5eE5fSWg?oc=5",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjFyODNOUURYUzNpdjl0V21Ma1N3Ui1yYU1aRlVOaWU4blduemRGLW81N21lejZ2SUlpNjdGeGFPWWZCWTFHRVo1SHlQME5mX3lNNXhhN0VYRVFpeVAyY21WcEV4dTRrb21VVkpnLWVueEU4N1k4bWQ2X0lfaWQ3RTU5N3loRkdPZEZzMHQ2cjk?oc=5",
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTzgzT0ZOUGJGMVlQck56VkpFenAxcW5RdWs3by1nQjdPYVVPRndwU251c2FOZ25mbFJ0UExxQUJmazBxVWdWa04zaHh6X0ZteC1PM2NQZ1MwNlVTWm8xZFU3ZjNQZUpNOEFJckxGOGNzRHBDNi1NNVlxWjFOLWtla0JneHVUeTNOdVRIMnRGSjJEWFZIZVppV01oT0Y0M3lSbWx6NURfZENLVUxieWFXV3VBanBMQjl1WlFkLXdNYw?oc=5"
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTzgzT0ZOUGJGMVlQck56VkpFenAxcW5RdWs3by1nQjdPYVVPRndwU251c2FOZ25mbFJ0UExxQUJmazBxVWdWa04zaHh6X0ZteC1PM2NQZ1MwNlVTWm8xZFU3ZjNQZUpNOEFJckxGOGNzRHBDNi1NNVlxWjFOLWtla0JneHVUeTNOdVRIMnRGSjJEWFZIZVppV01oT0Y0M3lSbWx6NURfZENLVUxieWFXV3VBanBMQjl1WlFkLXdNYw?oc=5",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMFhXOHNOcnJTY1ptNXZNZjFlRnMwc0piMFZVTDZjZmtfXzBtLWoyWENSMEw5ODJlSFV4aWlCZFFpcFN1MVE3YjFQUkJ6QmpMSkVJc0FEQmhSVFQ2YkNCQk9JMU0xeUhKQ0xZUl9iYXh0SzQzNXVzQThPVnh1b2cxVndHdktSY1pkNEdJZm5WbVlMSWNBZk5MVHBwSi1BMEx6OHdjWlVkWG9qbXc?oc=5",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejBNRWljOWl5dVZqVUFDVzVrRjFqWWFFRUgzVWlzN1JreFZ5RUNHUjMxcS1EY1BQc3JNbkZRUFJtb1BMYUMzNFFYLVgyRTBSd3VqOXdCTGF0a3N5OVlVX0wtZC1saGVmTHMwSTdxaFVIQ3plREt0b2FHelh5a2FNNHljMktWUHlaRFYzcU1rNGFPSXR2WVFvUkpvTm9hdmJ1clpRa2xDLURfbGNaeXoyTWpsZVRxNTVtZzJDbjNoaEF5VlF3d2c?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2kyMXk5cXYydXBGVEI2R1lWQ2dkdDFqZTRzSnhTMmstdWZiUGo1eWQ1QkZHOFBoSkhpX2xhNEFVd2k3QmQ2dVBJRnFoWmNUZWdVRHRveDhEMm5HekpKQzNOdUFLS0FYWDRCOVZqM3hveXlKcDlXRHdIM3Y0UmJRckx2eExXLTVtUklZT1VYdFpVNWo5U0VfWUw4cDFwZUJaSHhyZThtbHpkSEpVQzJaOUxmcw?oc=5",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV0NvV3E3Sjh0S2g5Z2ktU2xYRkQyRXliTExuMlNmOEJIQ24zOXhGaFNqV0Itc2xYRERLV2l6TkVneVRoN2p5QmxpUlk5c0p5dUJic3puZk9KMF9ZWnkxdWVMTUlJSHU1Mm10VFBhamVUS3NhX0FYLWlJRjNBX1JwRjV0aGU3SlFPVlA0dUhFTEM2U1hYOVY5dGcwMjJxUnItTGZMMzB6aHc4OVdnaG96cXFkcnR6bGFSY1RhQjFYaWVQQjhT?oc=5"
  ]
 }

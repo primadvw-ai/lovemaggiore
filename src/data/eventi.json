@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:18:02.777Z",
+ "updated": "2026-12-25T05:57:23.890Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -54,19 +54,6 @@
    "source": "redazione"
   },
   {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-17",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-17",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
    "id": "la-capostipite-2026-12-17",
    "category": "altro",
    "title": "La Capostipite",
@@ -102,19 +89,6 @@
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
    "url": "https://www.in-lombardia.it/index%2ephp/evento/presepe-sommerso-laveno-mombello-0",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-18",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-18",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -158,19 +132,6 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-19",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-19",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
    "id": "la-capostipite-2026-12-19",
    "category": "altro",
    "title": "La Capostipite",
@@ -206,19 +167,6 @@
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
    "url": "https://www.in-lombardia.it/index%2Ephp/evento/presepe-sommerso-laveno-mombello-0",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-20",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-20",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -275,19 +223,6 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-21",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-21",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
    "id": "il-sacro-fuoco-2026-12-21",
    "category": "altro",
    "title": "Il Sacro Fuoco",
@@ -336,19 +271,6 @@
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
    "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-22",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-22",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -405,19 +327,6 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-23",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-23",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/evento/sesto-calende-il-natale-e-di-casa",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
    "id": "il-sacro-fuoco-2026-12-23",
    "category": "altro",
    "title": "Il Sacro Fuoco",
@@ -470,19 +379,6 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "a-sesto-calende-il-natale-e-di-casa-2026-12-24",
-   "category": "altro",
-   "title": "A Sesto Calende il Natale è di casa",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Sesto Calende",
-   "place": "Piazza Garibaldi",
-   "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/sesto-calende-il-natale-e-di-casa",
-   "source": "inlombardia",
-   "sourceName": "in-Lombardia"
-  },
-  {
    "id": "il-sacro-fuoco-2026-12-24",
    "category": "altro",
    "title": "Il Sacro Fuoco",
@@ -507,19 +403,6 @@
    "url": "https://www.in-lombardia.it/evento/la-capostipite",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
-  },
-  {
-   "id": "la-vigilia-di-natale-sul-lago-a-suna-2026-12-24",
-   "category": "cultura",
-   "title": "La Vigilia di Natale sul lago a Suna",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Verbania",
-   "place": "Suna",
-   "sponda": "verbania",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmNBb1V0UE1OVkVjQUJ1Y1FuUEtvQndMSER2MnpMRXhVdzhrNlFWWWllekUtN2tBeVdWVmMxU0RCSHk5WHllTnM2Yy1qT3VHcEhsTnBRNG9xdGJna2VLX2U0dWxIbk5aZWFIWkI5STFOaEVNSUxvOUlfMkN5djdZRnVTa3EzNXZSWlRvLU4wY3JFNjFYVHhNbDNaLVFfTjhZNnh4OXFZMA?oc=5",
-   "source": "notizie",
-   "sourceName": "Eco Risveglio"
   },
   {
    "id": "lucine-di-natale-2026-12-24",
@@ -548,17 +431,43 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "vigilia-al-san-carlone-in-bicicletta-2026-12-24",
+   "id": "il-sacro-fuoco-2026-12-25",
    "category": "altro",
-   "title": "Vigilia al San Carlone in bicicletta",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Arona",
-   "place": "San Carlone",
-   "sponda": "arona",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRy1DM0xCQzhlcGxDOXNINmxLbUIzYVN5Qm1kdXZ5UjJ3ZUJJZ21mWG9VOU5Yb2drT3BXc3k0TEVvcG5hZkFuNzIzSHBSaFN0VEZkOF9fZTFMa21kbzJGeFhkT1cwMVk5VS1DeFJ0LU9DRE1rZjd6OElBMzlzc0luMnVJZ2x0emxQWE85WHZPazV1ME5YLTlMXzlQNmY?oc=5",
-   "source": "notizie",
-   "sourceName": "Rete55"
+   "title": "Il Sacro Fuoco",
+   "start": "2026-12-25",
+   "end": "2027-03-29",
+   "town": "Maccagno",
+   "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/il-sacro-fuoco",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "la-capostipite-2026-12-25",
+   "category": "altro",
+   "title": "La Capostipite",
+   "start": "2026-12-25",
+   "end": "2027-01-10",
+   "town": "Laveno",
+   "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/la-capostipite",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "lucine-di-natale-2026-12-25",
+   "category": "altro",
+   "title": "Lucine di Natale",
+   "start": "2026-12-25",
+   "end": "2027-01-06",
+   "town": "Leggiuno",
+   "place": "Leggiuno",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/lucine-di-natale",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
   },
   {
    "id": "natale-all-eremo-visita-guidata-a-santa-caterina-del-sasso-tra-arte-storia-e-spi-2026-12-25",
@@ -572,6 +481,19 @@
    "end": "2026-12-25",
    "place": "Eremo di Santa Caterina del Sasso, ore 16.30, a cura di Archeologistics; alle 18 la Santa Messa di Natale",
    "source": "redazione"
+  },
+  {
+   "id": "presepe-sommerso-a-laveno-mombello-2026-12-25",
+   "category": "altro",
+   "title": "Presepe Sommerso a Laveno Mombello",
+   "start": "2026-12-25",
+   "end": "2027-01-09",
+   "town": "Laveno",
+   "place": "Piazza Caduti del Lavoro, Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
   },
   {
    "id": "natale-al-san-carlone-aperture-straordinarie-della-statua-di-san-carlo-borromeo-2026-12-26",
