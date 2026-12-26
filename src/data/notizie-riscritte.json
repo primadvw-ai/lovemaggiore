@@ -1295,6 +1295,18 @@
    "title": "Il Natale all'Emporio dei Legami di Verbania",
    "day": "2026-12-25",
    "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LVmJTejZVeVVGU3p5aHVMaFRmdlEwTEd1dGRndlNkV0ROYWhid1NzN0dyY2RZNHZob3YtQ2R3cDIzU0lpOUQ4bWI5dllZY1M5TGtOWklHTDJnOE5rTC1DR2V3WGc0V3ZQQUxpUktST2pVQUZ3d014TzltSDJEQQ?oc=5",
+   "title": "Confronto: Seat Arona vs Dacia Sandero Stepway",
+   "day": "2026-12-26",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnFnY1JKcjdSamRIaHh3NUlGWWVDRjlhYmRzaUVLdUVPYkxKOTBfOW1pMFEydXh2ZUlfbzRPc3ZVa0V1b0tTSHNqVFREMFNiUVQ5TGY3NnEtcEw4OFM2X1JNMGM0Z01ibThvN2tyaE5FaHM3VEl5eWlNUlFJeVZNNjE3NmlibkJNMHR6Z3lHc3B5d2wwZFNZZlRZa1FKY0Q0ZmNubHRCOHI5ZFBTMHFGbGNqM3Z5N2JKRzVja0JfSQ?oc=5",
+   "title": "Da Tradate al Lago Maggiore, i paesi del Varesotto che festeggiano Santo Stefano",
+   "day": "2026-12-26",
+   "slug": "santo-stefano-in-festa-tra-varesotto-e-lago-maggiore"
   }
  ],
  "events": [],
@@ -1495,6 +1507,10 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1dyWHVULThEamNjVWV0TGs5bDNOMUJIUVJRbUxuUVk3a1luSm5Ra1hiWkJrQ1pad0k3YVBlRmtaZlpQM3lMc0lKRGNLQjNaaGp6RDkzU2ZKOGxRMXAtN3hReldCdWVKaVBLQUd5Z29DR2M5X19keE50NS1QUFoxT3lXNU5fZnB6bW9MSlRzUmg1akE?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXVzTUdwUmE0a2dwa2xiN19DLTRZX3MtazhCRkpSaWl4bTZPRXhGS3lrWEtnN2FVU3lxSGM0ZGV0azZLSWlFLTFSSjJRYVVFcVNoUXlBOXl1SUJ0Wm5CbnBTSEl4YWdqOWk4TlNRdFNDOFZsNzVLVVlObUpvMXgwMjJ6NVFmcGdPMll0VmJySUFkejV3TlpZenFhd1E0d2hJYW9UZkkxYkRUM3R6?oc=5",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2VOMHFlVkJyYXVHRkVCdlVKV3kxdkg3eGNVRGpDbmNWbHJzZEtTWGNIT1NxT1dWRUhGR0RBR1hWOHBKdjVNT181Z1A1ZTlKSzdJVE5RTlRWc0kxNVNMNHFnQjhzek1WVnM3YzQzaVI3bk1VX1BROC01QTF5UDlmRlVCZW1mVmM?oc=5",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMEM0anFtTkxaMHZjVVRZMy1KVG80WVJOWjBLN0RnZFlOWTZEXzUzQUZUdkh3Z2Z6c1hMZHMwem14Z0J3RnNVSVE0dnktZ1BaNWtBMGV2RVJzVHF4akRsNjJabGoyZHFNYUtYa004bDQzdktKTEtyZ2tIYnV5REVaaQ?oc=5"
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMEM0anFtTkxaMHZjVVRZMy1KVG80WVJOWjBLN0RnZFlOWTZEXzUzQUZUdkh3Z2Z6c1hMZHMwem14Z0J3RnNVSVE0dnktZ1BaNWtBMGV2RVJzVHF4akRsNjJabGoyZHFNYUtYa004bDQzdktKTEtyZ2tIYnV5REVaaQ?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnFnY1JKcjdSamRIaHh3NUlGWWVDRjlhYmRzaUVLdUVPYkxKOTBfOW1pMFEydXh2ZUlfbzRPc3ZVa0V1b0tTSHNqVFREMFNiUVQ5TGY3NnEtcEw4OFM2X1JNMGM0Z01ibThvN2tyaE5FaHM3VEl5eWlNUlFJeVZNNjE3NmlibkJNMHR6Z3lHc3B5d2wwZFNZZlRZa1FKY0Q0ZmNubHRCOHI5ZFBTMHFGbGNqM3Z5N2JKRzVja0JfSQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmMtU2pIQV9pRDlSc191dkIwbUhRMkF1cExrZEFqRjFMbnFKa0s4NU4xeUtidHZjdW1OZTZwREN4NTZOYkdPNE93Q1JLQkg2UVNFTk9hZk5vMkF1S0tiUDY1X05PVDZwYzRFUHNhLS0xNnVXUU5EQTZPdmJ3TXFkMWRCdlVjSGRz?oc=5",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LVmJTejZVeVVGU3p5aHVMaFRmdlEwTEd1dGRndlNkV0ROYWhid1NzN0dyY2RZNHZob3YtQ2R3cDIzU0lpOUQ4bWI5dllZY1M5TGtOWklHTDJnOE5rTC1DR2V3WGc0V3ZQQUxpUktST2pVQUZ3d014TzltSDJEQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcDM4Q3lxU09fLXU5OC1LOWJKOEFUbVhmeUJ3MDB5b21qSloxRVJTV3VFMDJMTFZ5LWRYM2drWWVLUU0xZGJMc1JQQ1NUTkx3bnhGVGpXQ1ROMTYxV0JHZk1uLVhBM2lKdEJnUS1Pa3cyWWkxWmg4TThDSDdoNzZscDNXUkNsby1OdVk4aTdzVl9yUXFEN3VkMExzemxobTBXRUVzOHN4a0RmeFgyNVRZUVV5Y1JxSDNL?oc=5"
  ]
 }
