@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:54:26.005Z",
+ "updated": "2026-12-26T20:07:27.686Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -504,7 +504,7 @@
    "town": "Laveno",
    "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/la-capostipite",
+   "url": "https://www.in-lombardia.it/evento/la-capostipite",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -517,7 +517,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -543,7 +543,7 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -585,6 +585,19 @@
    "end": "2027-01-01",
    "place": "Statua di San Carlo, ore 14-17",
    "source": "redazione"
+  },
+  {
+   "id": "tuffo-di-capodanno-nel-lago-a-baveno-2027-01-01",
+   "category": "cultura",
+   "title": "Tuffo di Capodanno nel lago a Baveno",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Baveno",
+   "place": "",
+   "sponda": "stresa",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbG1mYl84bkxSNVZPSkVxR1Z3ZzFtOHdHRWw1TkFmVzFMUFVjbkF2VkU2MGFZNWxrbmZycXJWYWFfR2N5X3dYYVpZOHdLcUNnbDM5SG9aaE4wczdjeXZmQ0l1RUJaX0VMdEY3d0M1cEpzT05xelhuWXIyYnNEVEJvcU9nMGdqTFJoVkZrdEp5NWI?oc=5",
+   "source": "notizie",
+   "sourceName": "NovaraToday"
   },
   {
    "id": "visita-guidata-al-san-carlone-2027-01-04",

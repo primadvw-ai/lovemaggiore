@@ -1325,9 +1325,33 @@
    "title": "Verbania, Babbo Natale è arrivato in moto per i bambni ricoverati in ospedale",
    "day": "2026-12-26",
    "slug": "a-verbania-babbo-natale-sceglie-le-due-ruote-per-i-piccoli-in-ospedale"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODE1UHFpWlJ6OGUzaXc2NHVSQlYzNnFEMENZUTkxQlRlMHhxWlk5N3R6TUhXZkxoRGhNbllXeVZmY1hHMnV6OGZmZFRBSDVoaS03cGpKYjB5LVNmcGw0V1RZV01FUGt0NHFQX3hrTXlwRnQwWmRQQkhCeFRBRlc2Rjc5M2t0aUtuWDMxX1dZR09SLTNsanFwa0diNmJ5bU5Bakw3S2U0TFJhQQ?oc=5",
+   "title": "Novara batte quasi tutta Italia al Conquizzone: prima in storia, il trono è ad Arona",
+   "day": "2026-12-26",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbG1mYl84bkxSNVZPSkVxR1Z3ZzFtOHdHRWw1TkFmVzFMUFVjbkF2VkU2MGFZNWxrbmZycXJWYWFfR2N5X3dYYVpZOHdLcUNnbDM5SG9aaE4wczdjeXZmQ0l1RUJaX0VMdEY3d0M1cEpzT05xelhuWXIyYnNEVEJvcU9nMGdqTFJoVkZrdEp5NWI?oc=5",
+   "title": "Tuffo di Capodanno nel lago: a Baveno il nuovo anno si festeggia con il cimento invernale",
+   "day": "2026-12-26",
+   "slug": "baveno-saluta-il-nuovo-anno-con-un-bagno-nel-lago-maggiore"
   }
  ],
- "events": [],
+ "events": [
+  {
+   "title": "Tuffo di Capodanno nel lago a Baveno",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Baveno",
+   "place": "",
+   "sponda": "stresa",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbG1mYl84bkxSNVZPSkVxR1Z3ZzFtOHdHRWw1TkFmVzFMUFVjbkF2VkU2MGFZNWxrbmZycXJWYWFfR2N5X3dYYVpZOHdLcUNnbDM5SG9aaE4wczdjeXZmQ0l1RUJaX0VMdEY3d0M1cEpzT05xelhuWXIyYnNEVEJvcU9nMGdqTFJoVkZrdEp5NWI?oc=5",
+   "source": "notizie",
+   "sourceName": "NovaraToday"
+  }
+ ],
  "evSeen": [
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UaG9hLU9XOWh1RzR2dnZLeTNsV3NseExSOFlVUlB2cEVaRHN3eG53RVVZYU1zaU5TQWdwSWcwN3ZtVUxCLVM0OUtJMDY3NjFQT01YbWxsNnB1UUVZcFE1R1B3VExUZnZwcnl3SFZaeVFqMUJF?oc=5",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWjN3eG1NYTJwREN0VWpaTXkwOUtiUE43RjB2UFZ5U3dneW9HdHB4ZzhzeWNyWnN6QVowZ3ZjLVFnVjZyUTJtVk9FRVRYREtCaUc0dW9kZG13cTBvN1l3Yl9tcmNWalFPZFZ0dmJlemx0c2ROWmlZd0RvOVB5WjlRNjVB?oc=5",
@@ -1538,6 +1562,8 @@
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHFkb3FrSDk4NWR0Q2hZS291eU05YUwxTFdLZ1IyQm5PQVJDazVyTE5EVGUyaTRsWEp4SUdldkhMWUVBM0JCSmlTdXoyXzUyaHE3X2I5eE5PZ1JPcGNHSjBGRzVneGtVV3FwSlJPd0NmNFFYM0JwcVF1Z3FJdmNZd01relQ5aGZvd3RCRElkaExrc0E5T1BVVkx4VGxnV1ltTVFva21LQnlBTUxDajdjanExRjNkMHBUYncweUtEcnNaOXpScUE?oc=5",
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjZVSHVBSUp4X1Jyb3lZTkhjckNmSGVXZVgycG9TLXZYY1BUT3VXQVdxWnFpM01VcXRuQUVoM3Qzd25EbWpFSUdZU3lxeUQycTdHQkItQ1dzZGQzd0I3YS1sUEkyMFJDN1R5eUNwWjRieUdYNlpxemt2cERCQXVVU2huNjdOdUtkblE3dFpNVmVkbVls?oc=5",
   "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOF9DbkJzTEh1bFZFSnZGU2ZRalRKMTNQa2F6YVFHS3RkRjBOOHVMb0R6TTlTU0xFVmUxY2FDdThpUV9qQUtNTWhuZjVBV29qN3ZTeUF3SHBTalY3el9iUjRmQzRKSjlPeVVmZHZmS3BJak5oTGhyOTVxemlCTTY2SkFRbWppRWFXczN0c2Jpa0ptaTVXaFJ4QUZCNGd3WE1JeEJJbjdIcTNseWZDdGo3bFR1UWhBblpqd1dWazVxY3RhaGp3b1Fvc2FfQ2RMaDdndWJUcjBCR2UwNjlQbFhJRkw3S09qeThMRTltMUpJMUHSAeMBQVVfeXFMTWlhcU1BOHNYeHBmUlVLdWhiUkIzOUZxWmhVY0FJQzMycEF4ckdqN2d3RHctY0h1VjdkekJNRkQtR0JRMmZVc0FtS1dnMkxoUk8yaE1LMGxQTlR3SE1QZHpSRjRuRm9xUThCYThIUmRqLTRWZ0lmUHdWWVNGc2haVDF3a0Zma1lBRGxUdVZob2hKTjN1SV9yWWVuRjRBdzkxOTJ5eWlxcmVQM3NzdVdxOW5tTkV6VnQzYzliSGozUElJQjdKNzcyZlE5aVNQamgxdy1oOWNTQ01acW9nWTdMdF83RzA?oc=5",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTBrODBJNnRXLWd1a2xIeG9JNUxBZWVQUzlJdllhcDVGU3VEeV9yV0lYN3ZuRmFfQWxnOVFLY2thc0pCUXpnVC1hTHF2MmRiaXdVN1BLUWNFWW56Nm9lREVOQUpVNHRFQWV2RkdhMHQtN0VoVEJuLUl2ckdwNy1aSjNJVExtZUF2OU9jbUNOenMzXzF0YmJDUFdQMzV6akoyRGc?oc=5"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTBrODBJNnRXLWd1a2xIeG9JNUxBZWVQUzlJdllhcDVGU3VEeV9yV0lYN3ZuRmFfQWxnOVFLY2thc0pCUXpnVC1hTHF2MmRiaXdVN1BLUWNFWW56Nm9lREVOQUpVNHRFQWV2RkdhMHQtN0VoVEJuLUl2ckdwNy1aSjNJVExtZUF2OU9jbUNOenMzXzF0YmJDUFdQMzV6akoyRGc?oc=5",
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbG1mYl84bkxSNVZPSkVxR1Z3ZzFtOHdHRWw1TkFmVzFMUFVjbkF2VkU2MGFZNWxrbmZycXJWYWFfR2N5X3dYYVpZOHdLcUNnbDM5SG9aaE4wczdjeXZmQ0l1RUJaX0VMdEY3d0M1cEpzT05xelhuWXIyYnNEVEJvcU9nMGdqTFJoVkZrdEp5NWI?oc=5",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODE1UHFpWlJ6OGUzaXc2NHVSQlYzNnFEMENZUTkxQlRlMHhxWlk5N3R6TUhXZkxoRGhNbllXeVZmY1hHMnV6OGZmZFRBSDVoaS03cGpKYjB5LVNmcGw0V1RZV01FUGt0NHFQX3hrTXlwRnQwWmRQQkhCeFRBRlc2Rjc5M2t0aUtuWDMxX1dZR09SLTNsanFwa0diNmJ5bU5Bakw3S2U0TFJhQQ?oc=5"
  ]
 }
