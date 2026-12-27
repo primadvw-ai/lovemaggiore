@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:07:27.686Z",
+ "updated": "2026-12-27T05:42:01.116Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -548,17 +548,56 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "visita-guidata-al-san-carlone-2026-12-26",
-   "category": "cultura",
-   "town": "Arona",
-   "sponda": "arona",
-   "url": "https://www.archeologistics.it/",
-   "sourceName": "Archeologistics",
-   "title": "Visita guidata al San Carlone",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "place": "Statua di San Carlo, ore 14.30",
-   "source": "redazione"
+   "id": "il-sacro-fuoco-2026-12-27",
+   "category": "altro",
+   "title": "Il Sacro Fuoco",
+   "start": "2026-12-27",
+   "end": "2027-03-29",
+   "town": "Maccagno",
+   "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/il-sacro-fuoco",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "la-capostipite-2026-12-27",
+   "category": "altro",
+   "title": "La Capostipite",
+   "start": "2026-12-27",
+   "end": "2027-01-10",
+   "town": "Laveno",
+   "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2ephp/evento/la-capostipite",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "lucine-di-natale-2026-12-27",
+   "category": "altro",
+   "title": "Lucine di Natale",
+   "start": "2026-12-27",
+   "end": "2027-01-06",
+   "town": "Leggiuno",
+   "place": "Leggiuno",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "presepe-sommerso-a-laveno-mombello-2026-12-27",
+   "category": "altro",
+   "title": "Presepe Sommerso a Laveno Mombello",
+   "start": "2026-12-27",
+   "end": "2027-01-09",
+   "town": "Laveno",
+   "place": "Piazza Caduti del Lavoro, Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
   },
   {
    "id": "visita-guidata-al-san-carlone-2026-12-28",
