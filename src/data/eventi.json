@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:25:50.279Z",
+ "updated": "2026-12-28T11:40:14.460Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -678,6 +678,19 @@
    "sourceName": "VCO Azzurra TV"
   },
   {
+   "id": "un-brindisi-al-nuovo-anno-all-eremo-di-santa-caterina-del-sasso-visita-guidata-c-2026-12-31",
+   "category": "cultura",
+   "town": "Leggiuno",
+   "sponda": "lombarda",
+   "url": "https://www.archeologistics.it/servizi-educativi/un-capodanno-semplice-576.html",
+   "sourceName": "Archeologistics",
+   "title": "Un brindisi al nuovo anno all'Eremo di Santa Caterina del Sasso: visita guidata con dolce e calici alla cascina del Quicchio",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "place": "Eremo di Santa Caterina del Sasso, ore 15, prenotazione obbligatoria",
+   "source": "redazione"
+  },
+  {
    "id": "capodanno-al-san-carlone-cioccolata-calda-degli-alpini-di-arona-2027-01-01",
    "category": "cultura",
    "town": "Arona",
@@ -691,6 +704,19 @@
    "source": "redazione"
   },
   {
+   "id": "capodanno-visita-guidata-all-eremo-di-santa-caterina-del-sasso-2027-01-01",
+   "category": "cultura",
+   "title": "Capodanno: visita guidata all'Eremo di Santa Caterina del Sasso",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Lago Maggiore",
+   "place": "Eremo di Santa Caterina del Sasso",
+   "sponda": "lombarda",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMFVGMDB2a1U5aGFaQ1BjR0thNWJnSGpXMzJTR0dBSWYzVmpJUjY3RmZZSTk5U0JvWGItbkd1R3F4VllCd0xlekJyTnRCNjRZQ1BlMDlsdU9JRWtUYXZENTRDeHN0X2Q0WnVRN0ZWeko4OTlsWVQ1bTJXTVY3Qkl4Y24wdkI5ZzczLXRjbkt6M2R0WnY0dU1wSlRVZDZqTlVmcWZsdmtMUEZGdklwaTgweG1fVExNWEJtdFlHQlBpSHJlRmQwUFU1MG0zLXpDTm5vTE1oRDZtT3VHbHNwc1RncE1aZTIyaDlLb0RwVzFR?oc=5",
+   "source": "notizie",
+   "sourceName": "VerbanoNews"
+  },
+  {
    "id": "tuffo-di-capodanno-nel-lago-a-baveno-2027-01-01",
    "category": "cultura",
    "title": "Tuffo di Capodanno nel lago a Baveno",
@@ -702,6 +728,19 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbG1mYl84bkxSNVZPSkVxR1Z3ZzFtOHdHRWw1TkFmVzFMUFVjbkF2VkU2MGFZNWxrbmZycXJWYWFfR2N5X3dYYVpZOHdLcUNnbDM5SG9aaE4wczdjeXZmQ0l1RUJaX0VMdEY3d0M1cEpzT05xelhuWXIyYnNEVEJvcU9nMGdqTFJoVkZrdEp5NWI?oc=5",
    "source": "notizie",
    "sourceName": "NovaraToday"
+  },
+  {
+   "id": "visite-al-san-carlone-per-le-feste-2027-01-01",
+   "category": "altro",
+   "title": "Visite al San Carlone per le feste",
+   "start": "2027-01-01",
+   "end": "2027-01-06",
+   "town": "Arona",
+   "place": "Statua del San Carlone",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZnAtRkJIM0E1R1hOdEdmQ1RoNWkyVEhuVk53QkNjeEZfWFhsUHR1R2I3V1hSMjNxcXhkN1dZZlBEUFprZGFJZDJSZGVsZVNfcWF1cWRQM2Q0N2RPU3kyYlhlTlVqdmd3cjExdEFQRHBkbU9la1JnbnVHdGNFNERFbmRYdkMzTEQ4TjJsZWpUbkE5N3luYm5ObnRsUG9IUmRpb2I3ZklUVWhxV2FFbXBWZTVmYUwwQ2FWRFhVelAxUjhEcmtkSzlR?oc=5",
+   "source": "notizie",
+   "sourceName": "VareseNews"
   },
   {
    "id": "visita-guidata-al-san-carlone-2027-01-04",
