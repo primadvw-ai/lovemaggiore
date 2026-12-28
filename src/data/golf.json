@@ -1,0 +1,182 @@
+[
+ {
+  "slug": "golf-club-des-iles-borromees",
+  "name": "Golf Club des Iles Borromées",
+  "town": "Brovello-Carpugnino",
+  "group": "vergante",
+  "holes": 18,
+  "layout": {
+   "it": "18 buche a circa 600 metri sul Vergante",
+   "de": "18 Loch auf rund 600 Metern im Vergante",
+   "en": "18 holes at about 600 metres in the Vergante"
+  },
+  "par": "72",
+  "hotel": false,
+  "site": "http://www.golfdesiles.it",
+  "desc": {
+   "it": "Sull'altopiano sopra Stresa e Lesa: dal green della 9 si vedono le montagne del Sempione e della Val Grande, e nelle giornate limpide dal tee della 18 si scorge lo skyline di Milano.",
+   "de": "Auf der Hochebene über Stresa und Lesa: Vom Grün der 9 sieht man die Berge des Simplon und des Val Grande, an klaren Tagen vom Abschlag der 18 sogar die Skyline von Mailand.",
+   "en": "On the plateau above Stresa and Lesa: from the 9th green you see the Simplon and Val Grande mountains, and on clear days the Milan skyline from the 18th tee."
+  }
+ },
+ {
+  "slug": "golf-club-alpino-di-stresa",
+  "name": "Golf Club Alpino di Stresa",
+  "town": "Vezzo (Gignese)",
+  "group": "vergante",
+  "holes": 9,
+  "layout": {
+   "it": "9 buche di montagna sotto il Mottarone",
+   "de": "9-Loch-Bergplatz unter dem Mottarone",
+   "en": "9-hole mountain course below the Mottarone"
+  },
+  "par": "69",
+  "hotel": false,
+  "site": "https://www.golfalpino.it",
+  "desc": {
+   "it": "Fondato nel 1924 e disegnato da Peter Gannon, è uno dei campi più antichi d'Italia. Si gioca da marzo a dicembre, con vista sul lago.",
+   "de": "1924 gegründet und von Peter Gannon entworfen, ist er einer der ältesten Plätze Italiens. Gespielt wird von März bis Dezember, mit Blick auf den See.",
+   "en": "Founded in 1924 and designed by Peter Gannon, it is one of Italy's oldest courses. Play runs from March to December, with views of the lake."
+  }
+ },
+ {
+  "slug": "arona-golf-club-borgo-ticino",
+  "name": "Arona Golf Club",
+  "town": "Borgo Ticino",
+  "group": "colline",
+  "holes": 9,
+  "layout": {
+   "it": "9 buche nelle colline sopra Arona",
+   "de": "9 Loch in den Hügeln über Arona",
+   "en": "9 holes in the hills above Arona"
+  },
+  "par": "68",
+  "hotel": false,
+  "site": "https://www.aronagolf.com",
+  "desc": {
+   "it": "Aperto nel 2003, è un nove buche nelle colline del basso lago, comodo da Arona e dalla zona di Malpensa.",
+   "de": "2003 eröffnet, ein 9-Loch-Platz in den Hügeln am Südende des Sees, gut erreichbar von Arona und Malpensa.",
+   "en": "Opened in 2003, a 9-hole course in the hills at the southern end of the lake, handy for Arona and Malpensa."
+  }
+ },
+ {
+  "slug": "golf-club-castelconturbia-agrate-conturbia",
+  "name": "Golf Club Castelconturbia",
+  "town": "Agrate Conturbia",
+  "group": "colline",
+  "holes": 27,
+  "layout": {
+   "it": "27 buche su tre percorsi da 9",
+   "de": "27 Loch auf drei 9-Loch-Schleifen",
+   "en": "27 holes on three nines"
+  },
+  "par": "",
+  "hotel": true,
+  "site": "https://www.golfclubcastelconturbia.it",
+  "desc": {
+   "it": "Tre percorsi da nove buche, combinabili in giri da 18, nelle colline novaresi a sud del lago. Il circolo ha un proprio golf hotel e una piscina.",
+   "de": "Drei 9-Loch-Schleifen, kombinierbar zu 18-Loch-Runden, in den Hügeln bei Novara südlich des Sees. Der Club hat ein eigenes Golfhotel und einen Pool.",
+   "en": "Three nines that combine into 18-hole rounds, in the Novara hills south of the lake. The club has its own golf hotel and a pool."
+  }
+ },
+ {
+  "slug": "bogogno-golf-resort",
+  "name": "Bogogno Golf Resort",
+  "town": "Bogogno",
+  "group": "colline",
+  "holes": 36,
+  "layout": {
+   "it": "Due percorsi da 18 buche, Bonora e Del Conte",
+   "de": "Zwei 18-Loch-Plätze, Bonora und Del Conte",
+   "en": "Two 18-hole courses, Bonora and Del Conte"
+  },
+  "par": "72",
+  "hotel": true,
+  "site": "https://www.bogognogolfresort.com",
+  "desc": {
+   "it": "Due campi da 18 buche par 72 disegnati da Robert von Hagge, aperti nel 1997, con resort e camere sul posto.",
+   "de": "Zwei 18-Loch-Plätze mit Par 72 von Robert von Hagge, eröffnet 1997, mit Resort und Zimmern vor Ort.",
+   "en": "Two par-72 18-hole courses by Robert von Hagge, opened in 1997, with a resort and rooms on site."
+  }
+ },
+ {
+  "slug": "golf-dei-laghi-travedona-monate",
+  "name": "Golf dei Laghi",
+  "town": "Travedona-Monate",
+  "group": "lombarda",
+  "holes": 18,
+  "layout": {
+   "it": "18 buche tra il Lago Maggiore e il Lago di Monate",
+   "de": "18 Loch zwischen Lago Maggiore und Lago di Monate",
+   "en": "18 holes between Lake Maggiore and Lake Monate"
+  },
+  "par": "",
+  "hotel": false,
+  "site": "https://www.golfdeilaghi.it",
+  "desc": {
+   "it": "Sulla sponda lombarda, il campo nasce nel 1993 in un bosco che fu dei Visconti, vicino al piccolo Lago di Monate.",
+   "de": "Am lombardischen Ufer entstand der Platz 1993 in einem Wald, der einst den Visconti gehörte, nahe dem kleinen Lago di Monate.",
+   "en": "On the Lombard shore, the course was laid out in 1993 in woodland once owned by the Visconti, near little Lake Monate."
+  }
+ },
+ {
+  "slug": "golf-club-varese-luvinate",
+  "name": "Golf Club Varese",
+  "town": "Luvinate",
+  "group": "lombarda",
+  "holes": 18,
+  "layout": {
+   "it": "18 buche sopra il Lago di Varese",
+   "de": "18 Loch über dem Lago di Varese",
+   "en": "18 holes above Lake Varese"
+  },
+  "par": "",
+  "hotel": false,
+  "site": "https://www.golfclubvarese.it",
+  "desc": {
+   "it": "Un circolo di lunga tradizione sulle colline di Varese, con vista sul Lago di Varese, a mezz'ora dalla sponda lombarda del Maggiore.",
+   "de": "Ein traditionsreicher Club in den Hügeln von Varese mit Blick auf den Lago di Varese, eine halbe Stunde vom lombardischen Ufer des Lago Maggiore.",
+   "en": "A long-established club in the hills of Varese overlooking Lake Varese, half an hour from the Lombard shore of Lake Maggiore."
+  }
+ },
+ {
+  "slug": "golf-club-patriziale-ascona",
+  "name": "Golf Club Patriziale Ascona",
+  "town": "Ascona (CH)",
+  "group": "svizzera",
+  "holes": 18,
+  "layout": {
+   "it": "18 buche pianeggianti sul delta della Maggia",
+   "de": "18 flache Loch am Maggiadelta",
+   "en": "18 flat holes on the Maggia delta"
+  },
+  "par": "",
+  "hotel": false,
+  "site": "https://www.golfascona.ch",
+  "desc": {
+   "it": "Sulla sponda svizzera, tra alberi maestosi a pochi passi dal lago: è considerato tra i percorsi più belli della Svizzera.",
+   "de": "Am Schweizer Ufer, zwischen mächtigen Bäumen nahe am See: gilt als einer der schönsten Plätze der Schweiz.",
+   "en": "On the Swiss shore, among stately trees close to the lake: it is considered one of the most attractive courses in Switzerland."
+  }
+ },
+ {
+  "slug": "golf-club-gerre-losone",
+  "name": "Golf Club Gerre Losone",
+  "town": "Losone (CH)",
+  "group": "svizzera",
+  "holes": 18,
+  "layout": {
+   "it": "18 buche alle porte delle valli ticinesi",
+   "de": "18 Loch am Eingang der Tessiner Täler",
+   "en": "18 holes at the gateway to the Ticino valleys"
+  },
+  "par": "",
+  "hotel": false,
+  "site": "https://golflosone.ch",
+  "desc": {
+   "it": "Inaugurato nel 2001 alle spalle di Ascona e Locarno, è il secondo campo da 18 buche della sponda svizzera del lago.",
+   "de": "2001 hinter Ascona und Locarno eröffnet, ist er der zweite 18-Loch-Platz am Schweizer Seeufer.",
+   "en": "Opened in 2001 behind Ascona and Locarno, it is the second 18-hole course on the Swiss shore of the lake."
+  }
+ }
+]

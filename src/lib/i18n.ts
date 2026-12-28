@@ -387,6 +387,11 @@ export const artCat = (c: string, lang: Lang) => ART_CATS[c]?.[lang] ?? c.replac
 
 /** Titoli e descrizioni pensati per i motori di ricerca (pagine elenco e località) */
 export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
+  golf: {
+    it: { t: "Golf sul Lago Maggiore: campi e circoli", d: "I campi da golf del Lago Maggiore: Iles Borromées e Alpino sopra Stresa, Castelconturbia, Bogogno, Golf dei Laghi, Varese, Ascona e Losone, con buche e link ai circoli." },
+    de: { t: "Golf am Lago Maggiore: Plätze und Clubs", d: "Die Golfplätze am Lago Maggiore: Iles Borromées und Alpino über Stresa, Castelconturbia, Bogogno, Golf dei Laghi, Varese, Ascona und Losone, mit Löchern und Links zu den Clubs." },
+    en: { t: "Golf on Lake Maggiore: courses and clubs", d: "The golf courses of Lake Maggiore: Iles Borromées and Alpino above Stresa, Castelconturbia, Bogogno, Golf dei Laghi, Varese, Ascona and Losone, with holes and links to the clubs." },
+  },
   mercati: {
     it: { t: "Mercati del Lago Maggiore: Luino, Intra, Arona, Stresa e Cannobio", d: "Il mercato del mercoledì a Luino, il sabato a Intra, il martedì ad Arona, il venerdì a Stresa e la domenica a Cannobio, con le Isole di Luce fino al 10 gennaio 2027." },
     de: { t: "Märkte am Lago Maggiore: Luino, Intra, Arona, Stresa und Cannobio", d: "Mittwochs Markt in Luino, samstags in Intra, dienstags in Arona, freitags in Stresa und sonntags in Cannobio, dazu die Isole di Luce bis 10. Januar 2027." },

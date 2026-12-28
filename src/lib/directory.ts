@@ -28,6 +28,9 @@ export interface DirConfig {
 }
 
 const zone = (g: string): L3 => ({
+  stresa: { it: "Stresa e Belgirate", de: "Stresa und Belgirate", en: "Stresa and Belgirate" },
+  isole: { it: "Isole Borromee", de: "Borromäische Inseln", en: "Borromean Islands" },
+  verbania: { it: "Verbania e Pallanza", de: "Verbania und Pallanza", en: "Verbania and Pallanza" },
   piste: { it: 'Sulle piste', de: 'Auf der Piste', en: 'On the slopes' },
   centro: { it: 'In paese', de: 'Im Ort', en: 'In town' },
 }[g] ?? { it: g, de: g, en: g });
@@ -36,12 +39,12 @@ export const zoneLabel = (g: string, lang: Lang) => zone(g)[lang];
 export const DIR: Record<DirKey, DirConfig> = {
   wedding: {
     items: wedding as DirItem[],
-    eyebrow: { it: 'Wedding sul Lago di Garda', de: 'Wedding am Gardasee', en: 'Wedding on Lake Garda' },
-    title: { it: 'Sposarsi sul Garda, dalle ville sul lago alle cantine in collina.', de: 'Heiraten am Gardasee, von Villen am See bis zu Weingütern in den Hügeln.', en: 'Getting married on Lake Garda, from lakeside villas to hillside wineries.' },
+    eyebrow: { it: 'Wedding sul Lago Maggiore', de: 'Wedding am Lago Maggiore', en: 'Wedding on Lake Maggiore' },
+    title: {it: "Sposarsi sul Lago Maggiore, tra grandi alberghi, ville e isole.", de: "Heiraten am Lago Maggiore, zwischen Grandhotels, Villen und Inseln.", en: "Getting married on Lake Maggiore, among grand hotels, villas and islands."},
     intro: (n) => ({
-      it: `${n} indirizzi tra ville storiche, castelli, hotel sul lago, sedi comunali per il rito civile e wedding planner che lavorano sul Garda in italiano, tedesco e inglese. Per ognuno trovi dove si trova, cosa offre e il collegamento diretto al sito.`,
-      de: `${n} Adressen: historische Villen, Burgen, Hotels am See, Orte für die standesamtliche Trauung und Hochzeitsplaner, die am Gardasee auf Deutsch, Italienisch und Englisch arbeiten. Zu jeder Adresse gibt es Lage, Angebot und den direkten Link zur Website.`,
-      en: `${n} addresses across historic villas, castles, lakeside hotels, town hall venues for civil ceremonies and wedding planners who work on Lake Garda in English, Italian and German. For each you'll find where it is, what it offers and a direct link to its website.`,
+      it: `${n} indirizzi tra grandi alberghi della Belle Époque, ville sull'acqua, sedi per il rito civile sulle isole e sul lungolago e wedding planner. Per ognuno trovi dove si trova, cosa offre e il collegamento diretto al sito.`,
+      de: `${n} Adressen: Grandhotels der Belle Époque, Villen am Wasser, Orte für die standesamtliche Trauung auf den Inseln und an der Promenade sowie Hochzeitsplaner. Zu jeder Adresse gibt es Lage, Angebot und den direkten Link zur Website.`,
+      en: `${n} addresses across Belle Époque grand hotels, villas on the water, civil ceremony venues on the islands and the lakefront, and wedding planners. For each you'll find where it is, what it offers and a direct link to its website.`,
     }),
     kinds: {
       location: { it: 'Location', de: 'Location', en: 'Venue' },
@@ -49,14 +52,14 @@ export const DIR: Record<DirKey, DirConfig> = {
       planner: { it: 'Wedding planner', de: 'Hochzeitsplaner', en: 'Wedding planner' },
     },
     blocks: [
-      ...['bresciana', 'veronese', 'trentina', 'entroterra'].map((g) => ({ key: g, label: zone(g), match: (i: DirItem) => i.kind !== 'planner' && i.group === g })),
+      ...['stresa', 'isole', 'verbania'].map((g) => ({ key: g, label: zone(g), match: (i: DirItem) => i.kind !== 'planner' && i.group === g })),
       { key: 'planner', label: { it: 'Wedding planner', de: 'Hochzeitsplaner', en: 'Wedding planners' }, match: (i: DirItem) => i.kind === 'planner' },
     ],
-    image: '/img/og.jpg',
+    image: '/img/hero-1.jpg',
     seo: {
-      it: { t: 'Matrimonio sul Lago di Garda: location e wedding planner', d: 'Ville storiche, castelli, hotel sul lago, riti civili e wedding planner per sposarsi sul Lago di Garda, sulla sponda bresciana, veronese e trentina.' },
-      de: { t: 'Heiraten am Gardasee: Locations und Hochzeitsplaner', d: 'Historische Villen, Burgen, Hotels am See, standesamtliche Trauorte und Hochzeitsplaner für die Hochzeit am Gardasee, an allen drei Ufern.' },
-      en: { t: 'Lake Garda weddings: venues and wedding planners', d: 'Historic villas, castles, lakeside hotels, civil ceremony venues and wedding planners for getting married on Lake Garda, on all three shores.' },
+      it: { t: "Matrimonio sul Lago Maggiore: ville, hotel e rito civile", d: "Grandi alberghi, ville sul lago, rito civile sulle Isole Borromee e a Villa Giulia e wedding planner per sposarsi sul Lago Maggiore, tra Stresa, Belgirate e Verbania." },
+      de: { t: "Heiraten am Lago Maggiore: Villen, Hotels und Standesamt", d: "Grandhotels, Villen am See, standesamtliche Trauung auf den Borromäischen Inseln und in der Villa Giulia sowie Hochzeitsplaner am Lago Maggiore, zwischen Stresa, Belgirate und Verbania." },
+      en: { t: "Lake Maggiore weddings: villas, hotels and civil ceremonies", d: "Grand hotels, lakeside villas, civil ceremonies on the Borromean Islands and at Villa Giulia, and wedding planners for getting married on Lake Maggiore, from Stresa and Belgirate to Verbania." },
     },
     itemTitle: (i, k) => ({
       it: `${i.name}, ${k.toLowerCase()} per matrimoni a ${i.town}`,
@@ -70,8 +73,8 @@ export const DIR: Record<DirKey, DirConfig> = {
       de: 'Die Einträge auf dieser Seite hat die Redaktion aus öffentlichen Informationen erstellt. Wenn Sie Ihren Eintrag vervollständigen, kommen Fotos, eigene Texte auf Deutsch, Italienisch und Englisch, Kapazität, Pakete und Anfragen hinzu, die direkt bei Ihnen ankommen, ohne Provision.',
       en: 'The listings on this page are compiled by our editors from public information. By completing your listing you add photos, your own texts in English, Italian and German, capacity, packages and availability requests that come straight to you, commission-free.',
     },
-    verify: { it: 'Disponibilità, capienze e condizioni cambiano di anno in anno: verificale sempre direttamente con la location o la planner.', de: 'Verfügbarkeit, Kapazitäten und Bedingungen ändern sich von Jahr zu Jahr: immer direkt bei der Location oder Planerin prüfen.', en: 'Availability, capacity and terms change from year to year: always check directly with the venue or planner.' },
-    more: { it: 'Altri indirizzi per sposarsi sul Garda', de: 'Weitere Hochzeitsadressen am Gardasee', en: 'More Lake Garda wedding addresses' },
+    verify: { it: 'Disponibilità, capienze, riti ammessi e condizioni cambiano di anno in anno: verificali sempre direttamente con la location, il Comune o la planner.', de: 'Verfügbarkeit, Kapazitäten, mögliche Trauungsformen und Bedingungen ändern sich von Jahr zu Jahr: immer direkt bei der Location, der Gemeinde oder der Planerin prüfen.', en: 'Availability, capacity, permitted ceremonies and terms change from year to year: always check directly with the venue, the town hall or the planner.' },
+    more: {it: "Altri indirizzi per sposarsi sul Lago Maggiore", de: "Weitere Hochzeitsadressen am Lago Maggiore", en: "More Lake Maggiore wedding addresses"},
   },
   nightlife: {
     items: nightlife as DirItem[],

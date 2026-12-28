@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { t, url, SEO, type Lang } from '../lib/i18n';
+import { clubs, GROUPS } from '../lib/golf';
+import { crumbs } from '../lib/seo';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const T = t(lang);
+const L = (o: Record<Lang, string>) => o[lang];
+const jsonld = [
+  crumbs([{ name: 'Lovemaggiore', url: url(lang) }, { name: 'Golf', url: alternates[lang] }]),
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://lovemaggiore.eu${url(lang, 'golf', c.slug)}`, name: c.name })) },
+];
+const intro = L({ it: `${clubs.length} circoli intorno al lago, dai campi storici sopra Stresa ai 36 buche di Bogogno fino ad Ascona e Losone in Svizzera. Per ogni circolo trovi buche, percorso, la presenza di un hotel e il collegamento al sito per green fee e tee time.`, de: `${clubs.length} Clubs rund um den See, von den historischen Plätzen über Stresa über die 36 Löcher von Bogogno bis nach Ascona und Losone in der Schweiz. Zu jedem Club gibt es Löcher, Kurs, Hotel und den Link zur Website für Greenfee und Startzeiten.`, en: `${clubs.length} clubs around the lake, from the historic courses above Stresa to the 36 holes of Bogogno and on to Ascona and Losone in Switzerland. For each club you'll find holes, layout, whether there's a hotel and a link to its website for green fees and tee times.` });
+---
+<Base lang={lang} title={SEO.golf[lang].t} description={SEO.golf[lang].d} image="/img/hero-2.jpg" alternates={alternates} current="golf" jsonld={jsonld}>
+  <PageHead eyebrow="Golf" title={L({ it: "Il Lago Maggiore in golf, dal Vergante alla sponda svizzera.", de: "Golf am Lago Maggiore, vom Vergante bis zum Schweizer Ufer.", en: "Golf on Lake Maggiore, from the Vergante to the Swiss shore." })} intro={intro} crumbs={[['Lovemaggiore', url(lang)], ['Golf', '']]}>
+    <nav class="bk-chips" aria-label="Golf">
+      {GROUPS.map((g) => <a class="chip" href={`#${g.key}`}>{g.label[lang]} <small>{clubs.filter((c) => c.group === g.key).length}</small></a>)}
+    </nav>
+  </PageHead>
+  <div class="wrap bk-page">
+    {GROUPS.map((g) => (
+      <section class="bk-cat" id={g.key}>
+        <div class="bk-cat-head"><div><div class="eyebrow">Golf</div><h2>{g.label[lang]}</h2></div></div>
+        <div class="bk-grid">
+          {clubs.filter((c) => c.group === g.key).map((c) => (
+            <a class="bk-card gf-card" href={url(lang, 'golf', c.slug)}>
+              <div class="gf-top">
+                {c.holes ? <span class="gf-num">{c.holes}</span> : <span class="gf-num sm">Range</span>}
+                <span class="gf-unit">{c.holes ? L({ it: "buche", de: "Loch", en: "holes" }) : L({ it: "campo pratica", de: "Übungsanlage", en: "practice only" })}</span>
+                {c.hotel && <span class="gf-hotel">{L({ it: "Con hotel", de: "Mit Hotel", en: "With hotel" })}</span>}
+              </div>
+              <div class="bk-body">
+                <h3>{c.name}</h3>
+                <p>{c.town}</p>
+                <p class="gf-lay">{c.layout[lang]}</p>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+    <aside class="bk-info gf-claim">
+      <div>
+        <h2>{L({ it: "Gestite un circolo sul Lago Maggiore?", de: "Sie führen einen Golfclub am Lago Maggiore?", en: "Do you run a golf club on Lake Maggiore?" })}</h2>
+        <p>{L({ it: "Le schede di questa pagina sono compilate dalla redazione con le informazioni pubbliche. Completando la scheda aggiungete foto, testi vostri, prenotazione dei tee time, green fee e pacchetti con hotel, con le richieste che arrivano direttamente a voi, senza commissioni.", de: "Die Einträge auf dieser Seite hat die Redaktion aus öffentlichen Informationen erstellt. Wenn Sie Ihren Eintrag vervollständigen, kommen Fotos, eigene Texte, Startzeitbuchung, Greenfees und Hotelpakete hinzu, und Anfragen gehen direkt an Sie, ohne Provision.", en: "The listings on this page are compiled by our editors from public information. By completing your listing you add photos, your own texts, tee time booking, green fees and hotel packages, with enquiries going straight to you, commission-free." })}</p>
+      </div>
+      <div class="gf-claim-cta">
+        <a class="btn btn-primary" href="mailto:info@lovemaggiore.eu?subject=Scheda%20golf%20Lovemaggiore">{L({ it: "Completa la scheda", de: "Eintrag vervollständigen", en: "Complete your listing" })}</a>
+        <a class="lnk" href={url(lang, 'partner')}>{T.nav.partner} →</a>
+      </div>
+    </aside>
+    <p class="verify">{L({ it: "Orari, green fee e condizioni di accesso (handicap, tessera federale) cambiano con la stagione: verificali sempre sul sito del circolo prima di prenotare.", de: "Öffnungszeiten, Greenfees und Spielberechtigung (Handicap, Verbandsausweis) ändern sich je nach Saison: vor der Buchung immer auf der Website des Clubs prüfen.", en: "Opening times, green fees and playing requirements (handicap, federation card) change with the season: always check the club website before booking." })}</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>

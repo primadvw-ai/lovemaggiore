@@ -1,1 +1,119 @@
-[]
+[
+ {
+  "slug": "grand-hotel-des-iles-borromees",
+  "name": "Grand Hotel des Iles Borromées",
+  "kind": "location",
+  "town": "Stresa",
+  "group": "stresa",
+  "site": "https://borromees.com",
+  "desc": {
+   "it": "Il grand hotel cinque stelle di Stresa, di fronte alle Isole Borromee: saloni affrescati e dorati per il ricevimento e un giardino sul lago per le cerimonie simboliche.",
+   "de": "Das Fünf-Sterne-Grandhotel von Stresa gegenüber den Borromäischen Inseln: freskierte, vergoldete Säle für den Empfang und ein Garten am See für symbolische Zeremonien.",
+   "en": "Stresa's five-star grand hotel facing the Borromean Islands: frescoed, gilded halls for the reception and a lakeside garden for symbolic ceremonies."
+  }
+ },
+ {
+  "slug": "regina-palace-stresa",
+  "name": "Hotel Regina Palace",
+  "kind": "location",
+  "town": "Stresa",
+  "group": "stresa",
+  "site": "https://reginapalace.it",
+  "desc": {
+   "it": "Aperto nel 1908, è uno dei grandi alberghi Liberty del lungolago di Stresa, con giardino sul lago e saloni per cerimonia e banchetto.",
+   "de": "1908 eröffnet, eines der großen Jugendstilhotels an der Uferpromenade von Stresa, mit Garten am See und Sälen für Zeremonie und Festessen.",
+   "en": "Opened in 1908, one of the great Art Nouveau hotels on the Stresa lakefront, with a lakeside garden and halls for the ceremony and banquet."
+  }
+ },
+ {
+  "slug": "villa-e-palazzo-aminta-stresa",
+  "name": "Villa e Palazzo Aminta",
+  "kind": "location",
+  "town": "Stresa",
+  "group": "stresa",
+  "site": "https://www.villa-aminta.it",
+  "desc": {
+   "it": "Hotel di lusso sul lungolago tra Stresa e Baveno, affacciato sulle Isole Borromee, con terrazze e giardini per cerimonie simboliche e ricevimenti.",
+   "de": "Luxushotel an der Uferstraße zwischen Stresa und Baveno mit Blick auf die Borromäischen Inseln, mit Terrassen und Gärten für symbolische Zeremonien und Empfänge.",
+   "en": "A luxury hotel on the lakefront between Stresa and Baveno overlooking the Borromean Islands, with terraces and gardens for symbolic ceremonies and receptions."
+  }
+ },
+ {
+  "slug": "villa-claudia-dal-pozzo-belgirate",
+  "name": "Villa Claudia dal Pozzo",
+  "kind": "location",
+  "town": "Belgirate",
+  "group": "stresa",
+  "site": "https://villaclaudiadalpozzo.it",
+  "desc": {
+   "it": "Dimora del 1827 della famiglia Dal Pozzo, con pontile privato sul lago. Il rito civile si può celebrare in giardino, a bordo piscina o nelle sale, che accolgono fino a 160 invitati seduti.",
+   "de": "Sitz der Familie Dal Pozzo aus dem Jahr 1827 mit eigenem Bootssteg. Die standesamtliche Trauung ist im Garten, am Pool oder in den Sälen möglich, die bis zu 160 Gäste am Tisch fassen.",
+   "en": "The Dal Pozzo family residence, built in 1827, with a private pier. Civil ceremonies can be held in the garden, by the pool or in the halls, which seat up to 160 guests."
+  }
+ },
+ {
+  "slug": "isola-dei-pescatori-rito-civile",
+  "name": "Isola dei Pescatori",
+  "kind": "civile",
+  "town": "Stresa",
+  "group": "isole",
+  "site": "https://www.comune.stresa.vb.it",
+  "desc": {
+   "it": "Il borgo dei pescatori delle Isole Borromee ha una piccola sala comunale dove il Comune di Stresa celebra matrimoni civili per una trentina di invitati, con ristoranti e piccoli hotel per il ricevimento.",
+   "de": "Das Fischerdorf der Borromäischen Inseln hat einen kleinen Gemeindesaal, in dem die Gemeinde Stresa standesamtliche Trauungen für rund 30 Gäste vollzieht; Restaurants und kleine Hotels für den Empfang gibt es auf der Insel.",
+   "en": "The fishing village of the Borromean Islands has a small municipal room where the town of Stresa performs civil weddings for about 30 guests, with restaurants and small hotels for the reception."
+  }
+ },
+ {
+  "slug": "villa-giulia-verbania",
+  "name": "Villa Giulia",
+  "kind": "civile",
+  "town": "Verbania Pallanza",
+  "group": "verbania",
+  "site": "https://www.comune.verbania.it",
+  "desc": {
+   "it": "Villa comunale dei primi del Novecento sul lungolago di Pallanza: il matrimonio civile si celebra nel giardino all'inglese sul lago, nelle sale o sulla terrazza panoramica.",
+   "de": "Städtische Villa vom Anfang des 20. Jahrhunderts an der Promenade von Pallanza: Die standesamtliche Trauung findet im englischen Garten am See, in den Sälen oder auf der Panoramaterrasse statt.",
+   "en": "A municipal villa from the early 1900s on the Pallanza lakefront: civil weddings are held in the English garden by the lake, in the halls or on the panoramic terrace."
+  }
+ },
+ {
+  "slug": "villa-rusconi-clerici-verbania",
+  "name": "Villa Rusconi-Clerici",
+  "kind": "location",
+  "town": "Verbania Pallanza",
+  "group": "verbania",
+  "site": "https://www.villarusconiclerici.it",
+  "desc": {
+   "it": "Villa di fine Ottocento sul Golfo Borromeo, con uno dei pochi grandi giardini all'inglese direttamente sulla riva e un padiglione in ferro battuto per 50-200 invitati.",
+   "de": "Villa aus dem späten 19. Jahrhundert am Golf der Borromäer, mit einem der wenigen großen englischen Gärten direkt am Ufer und einem schmiedeeisernen Pavillon für 50 bis 200 Gäste.",
+   "en": "A late-19th-century villa on the Borromean Gulf, with one of the few large English gardens right on the shore and a wrought-iron pavilion for 50 to 200 guests."
+  }
+ },
+ {
+  "slug": "grand-hotel-majestic-pallanza",
+  "name": "Grand Hotel Majestic",
+  "kind": "location",
+  "town": "Verbania Pallanza",
+  "group": "verbania",
+  "site": "https://www.grandhotelmajestic.it",
+  "desc": {
+   "it": "Albergo storico sull'acqua a Pallanza, con giardino sul lago e la Sala Toscanini per ricevimenti fino a 150 invitati; il municipio per il rito civile è raggiungibile a piedi o in barca.",
+   "de": "Historisches Hotel direkt am Wasser in Pallanza, mit Garten am See und dem Toscanini-Saal für Empfänge bis 150 Gäste; das Rathaus für die standesamtliche Trauung ist zu Fuß oder per Boot erreichbar.",
+   "en": "A historic hotel right on the water in Pallanza, with a lakeside garden and the Toscanini Room for receptions of up to 150 guests; the town hall for the civil ceremony is reachable on foot or by boat."
+  }
+ },
+ {
+  "slug": "italian-lakes-wedding",
+  "name": "Italian Lakes Wedding",
+  "kind": "planner",
+  "town": "Lago Maggiore e Lago d’Orta",
+  "group": "stresa",
+  "site": "https://www.italianlakeswedding.com",
+  "desc": {
+   "it": "Agenzia di wedding planning specializzata nei laghi italiani, con una coordinatrice dedicata al Lago Maggiore e al Lago d'Orta per cerimonie civili, religiose e simboliche.",
+   "de": "Hochzeitsagentur für die italienischen Seen, mit einer eigenen Koordinatorin für Lago Maggiore und Ortasee, für standesamtliche, kirchliche und symbolische Trauungen.",
+   "en": "A wedding planning agency specialising in the Italian lakes, with a dedicated coordinator for Lake Maggiore and Lake Orta, for civil, religious and symbolic ceremonies."
+  }
+ }
+]
