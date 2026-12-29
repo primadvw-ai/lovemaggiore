@@ -1397,6 +1397,24 @@
    "title": "Verbania: una targhetta in via Ruga per ricordare Landini, il gatto simbolo di Pallanza",
    "day": "2026-12-28",
    "slug": "pallanza-non-dimentica-il-gatto-landini-il-suo-ricordo-in-via-ruga"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2xuRVM4THZkdEhTd2VWa192NVB2TERMR2tzZUdiRTctZ1ctUWVUNWZQWlQyMndTWF9lamZIQUNHUGdaX2EtemRsVEZzNmVZN05NSENWeTFsbV9kZk5UYmlodktjUnU0QlBMaW1qYm1iY29zNjhfYUhVZ2hDR2JKYld4OWR1WFpTMUI1VGE3M01VMmMxVk5OZEZweDVJU1UtRi1Cc1NGLWJiVTU4b0xIOV9R?oc=5",
+   "title": "Verbania, il trasloco della colonia felina non convince le volontarie",
+   "day": "2026-12-29",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14NjlpN0lQaFB3ay1aOEdPbUtIdks0XzVlVWx1TTR2SUFBaTFnaWFvUDdGV3ZzbnlpX0FzOFV3cGwtVUVaQ0pjMGgzemg3R283d1VsQTBPU180ejY5UjJtRFBfRS1iTkk?oc=5",
+   "title": "Primo dell’anno con visita alla statua del San Carlone ad Arona",
+   "day": "2026-12-29",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYXFHOE1USWRqMGdwUUpnYVdlb1Q5eHBNVUd6MXBKcE9IUmxjLXdmQWp3WFhacXlBMTlVSDhZMVc5dzVUdVRHSmdMcFQ2Zm5zNWVpWS1fZDN4RzRzTTNIb2MzbVRqQmhyUFBuVjlsU1N4ME15SUdwOW1CTTFiUy03bWZnREM4QWFYMHJ6X0k0bzdVMUREZEVMQjA5TVhBT2I0QzI5S09XaF8teWN2T1NBWUNoSzI2dVZBOV85LWR6bndIaTRpSk5fSWRvXzVFRDM2RU1NUUhYMW0?oc=5",
+   "title": "Verbania, l'incontro di Carlo Galliera con i ragazzi del Christmas camp",
+   "day": "2026-12-29",
+   "slug": "a-verbania-i-ragazzi-del-christmas-camp-incontrano-carlo-galliera"
   }
  ],
  "events": [
@@ -1443,6 +1461,17 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZnAtRkJIM0E1R1hOdEdmQ1RoNWkyVEhuVk53QkNjeEZfWFhsUHR1R2I3V1hSMjNxcXhkN1dZZlBEUFprZGFJZDJSZGVsZVNfcWF1cWRQM2Q0N2RPU3kyYlhlTlVqdmd3cjExdEFQRHBkbU9la1JnbnVHdGNFNERFbmRYdkMzTEQ4TjJsZWpUbkE5N3luYm5ObnRsUG9IUmRpb2I3ZklUVWhxV2FFbXBWZTVmYUwwQ2FWRFhVelAxUjhEcmtkSzlR?oc=5",
    "source": "notizie",
    "sourceName": "VareseNews"
+  },
+  {
+   "title": "Primo dell'anno con visita al San Carlone",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Arona",
+   "place": "Statua del San Carlone",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14NjlpN0lQaFB3ay1aOEdPbUtIdks0XzVlVWx1TTR2SUFBaTFnaWFvUDdGV3ZzbnlpX0FzOFV3cGwtVUVaQ0pjMGgzemg3R283d1VsQTBPU180ejY5UjJtRFBfRS1iTkk?oc=5",
+   "source": "notizie",
+   "sourceName": "il Tacco di Bacco"
   }
  ],
  "evSeen": [
@@ -1676,6 +1705,14 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYnpxeWU5RGJkUEpOQkdEMmNuR0YtSnZ4ZERGd0xQSFduVlNyVVNxZGNvelZCM1hkR3l2eE9ZRUlETGxCY2hLZVFSRVh1eUlnTlRRNzhleTA3azhYdVFndTFERmI4cDF4OVNxX3ZyVlNRbmYxNmVfMzFYbkFYWWVtaE10YVpFVWM0MXpHWkY2MUF5aU9EdEhCVWRFZXYwQTJWdk1QUm9Mc0VzTUdleHBZdTA4SGljeVZEdzVGV0M0ci1McERLVDU2NDFQcktjQQ?oc=5",
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZjBUeDVUUzBrUVZtSl9LbkdOc3Brbl9mYlJxMXlCVmZqSlhDejBQTEFpMGpfakd1UHh4Qk5qdjJNT1JybU9nVGI5VDYzSXppNUoySzFzNm53QUl3U2J4eHdlNmZFNXJrLXRPMXV2TWxFQ05yS3hyQVdJYzBuRU1XR2lWRGFXcm9WbXJJWGRmVG1JeWViUmVzaE13bTIwLXpGMjQxWHZzNWk0QTFOVEFqMV8zT083cmxIR0RPUGY5aG9tUlVadDRGMFBQMF9YRm9RUWYybi1iTzNvOFN3NTdrbUN3U3NsRDA0UEUzSQ?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYTVqWG5ocUZmcXIwRFk3NHliMFNKWVVpaWI2dTRUM0hYeERJNGI3YjRtdlFUMUZsM0tZLVdIOXJRMWM5aVRhOXhuck92b0ZQVEFnVjhGS21fSmZDeVRFTzhMVUcxOFVPcFFPVVRVV2p3ZDRBQm85aXV6TERia1VYU1lkdkNEMzBQaXdsY3FCanl4azV1cU5EQXlZaDRvSlFJbU1rU1F2Q0ttZTNHWHVMWUE5LWJSc0JzNlQ4cVpla2dyN0VkU0tR?oc=5",
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSVlMZjJUUzYybzVQLWpyeGtmaTdhQzVMSmVlYTlLelA1SEJJNVBFR2hUajc1eVE3eVVWRjY2YTA3aF9mbWFBMHAxQVdGMVE0N1d6NHY5UUFhMC02N3BjUTVTZFVCRzFjZ0dlUm5IWmtYSHRqY1ZNS05CRDVXR1RJS183bWN6RHl6aVVsMmlzd0kyQkF2ME9ETTJkNU9Zb19kbThQU3RwT1ZxVS0tVG4wSEF5ZjZ5Rnp4YjN0a1ZaaDB1R01sUHBCVjNBT3RpTldIQ1RJ?oc=5"
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSVlMZjJUUzYybzVQLWpyeGtmaTdhQzVMSmVlYTlLelA1SEJJNVBFR2hUajc1eVE3eVVWRjY2YTA3aF9mbWFBMHAxQVdGMVE0N1d6NHY5UUFhMC02N3BjUTVTZFVCRzFjZ0dlUm5IWmtYSHRqY1ZNS05CRDVXR1RJS183bWN6RHl6aVVsMmlzd0kyQkF2ME9ETTJkNU9Zb19kbThQU3RwT1ZxVS0tVG4wSEF5ZjZ5Rnp4YjN0a1ZaaDB1R01sUHBCVjNBT3RpTldIQ1RJ?oc=5",
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYXFHOE1USWRqMGdwUUpnYVdlb1Q5eHBNVUd6MXBKcE9IUmxjLXdmQWp3WFhacXlBMTlVSDhZMVc5dzVUdVRHSmdMcFQ2Zm5zNWVpWS1fZDN4RzRzTTNIb2MzbVRqQmhyUFBuVjlsU1N4ME15SUdwOW1CTTFiUy03bWZnREM4QWFYMHJ6X0k0bzdVMUREZEVMQjA5TVhBT2I0QzI5S09XaF8teWN2T1NBWUNoSzI2dVZBOV85LWR6bndIaTRpSk5fSWRvXzVFRDM2RU1NUUhYMW0?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzl1bzN5eklNdVZHY3R4NGRlMDlDa3Y2MmRwOHp0dFJ1LXlpMlZrQUQyR1p1eU5LTlNsQXUwUjZYQk9DbFU4cDg3QlVLaGF6SHdSaTNuSXZucHlHT2I0WUVVSVRWQ1FVWFdFTXZGQVVSemEtUDhDVURHUk9pWFMtbzdleW1FOENYYnFUTW1FTDRVVUpJMnR0WEZkYWNIdWg2MkVlOGdwM1pJZGVBb3JBZF83VEc5X3FNT2ZTZFBB?oc=5",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2xuRVM4THZkdEhTd2VWa192NVB2TERMR2tzZUdiRTctZ1ctUWVUNWZQWlQyMndTWF9lamZIQUNHUGdaX2EtemRsVEZzNmVZN05NSENWeTFsbV9kZk5UYmlodktjUnU0QlBMaW1qYm1iY29zNjhfYUhVZ2hDR2JKYld4OWR1WFpTMUI1VGE3M01VMmMxVk5OZEZweDVJU1UtRi1Cc1NGLWJiVTU4b0xIOV9R?oc=5",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14NjlpN0lQaFB3ay1aOEdPbUtIdks0XzVlVWx1TTR2SUFBaTFnaWFvUDdGV3ZzbnlpX0FzOFV3cGwtVUVaQ0pjMGgzemg3R283d1VsQTBPU180ejY5UjJtRFBfRS1iTkk?oc=5",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvUFdod2ZnNXFFZlpJT1hmWVZTZ3hYcWVQNkMxRmczWDVVdUlPZTRWR2FGWUR2dS0xNnJFcVNITTFWWm5GMENVZjNXeWpWSDBXSnZlMWpOaS1aVEdsWlhRVlQ1eF84aWViZ1pKMWk3Q1g?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFdZamFIOVdBSGpleVdHdC01aVQzMk53YlNIM2ZTdE9haWZhT3dhMktQSjBCNXk1X3g0QXRzaThVclNsbU5fcVpEVURoM0RzME5wUUxiYW5pc3ZwZDhpU2JITnBFLWlJWk9nS1RkN292dzRfX3FpRVhzZldFWW1HZHBTVjF0cGtrUmxMUGpZWWVrVjNQQ1libHFvSnVXZ3hxd0UtbEl6T2VlX0NMa0UwdjhyRTJxSmxlOW9jYg?oc=5",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnBWWnBOQVpqQ1pESGY1eWtjRzFmQjBDQUE4a1V2T2xaMnk1WlF4Q3ZqWE82VEY4ZV8zNkppNFlSS3JxSnd5MjNhZXFBYkhsbjUtQ3AxZlNMS0Q1ZVJMeW44d1Z4SEg2NDBHLWlvVG1xUXZLbzJKdktKZXFjOV9lVzZUNXpLNzg5V3Q4THdiN1ZzQkFxUzlrdkxNUHh5S3hiak1n?oc=5",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdENhbXZOOEcxejdYcnJ2S01WY1BfTDdBYXg0aGRHX1RfbVg3VXFxb2oyQ09DOGxKZXpLVVBDdjNRR282TkN4YWJtRmh5T0k2TDFqVzA1UG9zRlZnU0kwM1dyejhBVm5iSFB0NU1BeWpNUTFIdGp3LTY4WnhQNm1lNEJYMGJXQUozRGdB?oc=5"
  ]
 }
