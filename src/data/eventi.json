@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:03:25.132Z",
+ "updated": "2026-12-29T16:31:16.477Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -660,7 +660,7 @@
    "town": "Maccagno",
    "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/il-sacro-fuoco",
+   "url": "https://www.in-lombardia.it/evento/il-sacro-fuoco",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -673,7 +673,7 @@
    "town": "Laveno",
    "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/la-capostipite",
+   "url": "https://www.in-lombardia.it/evento/la-capostipite",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -686,7 +686,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -699,9 +699,22 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "capodanno-al-lago-ad-arona-musica-food-e-conto-alla-rovescia-2026-12-31",
+   "category": "sagra",
+   "title": "Capodanno al Lago ad Arona: musica, food e conto alla rovescia",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Arona",
+   "place": "Lungolago",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGt5SEwyaFc2VDdaNDRBeThkYUlvTklkenVzZmFBbEVjY04tWV9kOGdNM0V3THBCWlBWUlk0aEFsLVZZZzM5R3FHUmJLZ2ZobXRJRHRqTXVsUkVYZUI1Z25IaVV1VHVyellwTU8wV2hYTmdvdkE?oc=5",
+   "source": "notizie",
+   "sourceName": "NovaraToday"
   },
   {
    "id": "capodanno-in-piazza-a-cannobio-2026-12-31",
@@ -780,6 +793,19 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbG1mYl84bkxSNVZPSkVxR1Z3ZzFtOHdHRWw1TkFmVzFMUFVjbkF2VkU2MGFZNWxrbmZycXJWYWFfR2N5X3dYYVpZOHdLcUNnbDM5SG9aaE4wczdjeXZmQ0l1RUJaX0VMdEY3d0M1cEpzT05xelhuWXIyYnNEVEJvcU9nMGdqTFJoVkZrdEp5NWI?oc=5",
    "source": "notizie",
    "sourceName": "NovaraToday"
+  },
+  {
+   "id": "visita-di-capodanno-alla-statua-del-san-carlone-2027-01-01",
+   "category": "cultura",
+   "title": "Visita di Capodanno alla statua del San Carlone",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Arona",
+   "place": "Statua del San Carlone",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTi1VcC0tMVowZ2NaTDBWX3l6RGRUOFZwcDRramQ0c3l6Yms1dFBqNWswTzRnUGxGc09VRFU5QlE5QnNwNDN5UHVleFVMdUxPSHJqRTlrSEt5RnN0VGZxeUNjOVFYTXlKMVdRWXlscTZZWTJBS2IyM2UwU1RiS1N0T082akpFRlpIVjRRbFpKZ0NDQQ?oc=5",
+   "source": "notizie",
+   "sourceName": "Ticino Notizie"
   },
   {
    "id": "visite-al-san-carlone-per-le-feste-2027-01-01",

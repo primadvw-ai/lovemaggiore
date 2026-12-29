@@ -1415,6 +1415,30 @@
    "title": "Verbania, l'incontro di Carlo Galliera con i ragazzi del Christmas camp",
    "day": "2026-12-29",
    "slug": "a-verbania-i-ragazzi-del-christmas-camp-incontrano-carlo-galliera"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdC1Bd1lpY1dWSU1XNTBON29ISF9yeE44NXk5Q0hmbzBrSllCTzhFOHZpN0FUd2xBV2JwZ1Bwcl9sN2lqcFUtb3JGWFMtaThLSEdudkcwVWZXemw1NUR3dWpZN1Ixc1RWMVFpUGdZeElHeEVOR1hqMkp6N0pmRXJ0T2Q3WXZMczZtclJxN29odi0yZjZLcmhoSEFpUXR2dGZnY0pKYTZ0QmEtWWJpSjNSdHBFYkNUdHZQSTVGc3pWeEhiVE5ZMXhOTTAycDVkaFBoT3VyYjBOWVVHUktPWV83ZkZfZGNvRG12?oc=5",
+   "title": "Verbania, l’associazione Veronica Argento dona nuovi spazi all’oncoematologia pediatrica di Pavia",
+   "day": "2026-12-29",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGt5SEwyaFc2VDdaNDRBeThkYUlvTklkenVzZmFBbEVjY04tWV9kOGdNM0V3THBCWlBWUlk0aEFsLVZZZzM5R3FHUmJLZ2ZobXRJRHRqTXVsUkVYZUI1Z25IaVV1VHVyellwTU8wV2hYTmdvdkE?oc=5",
+   "title": "Capodanno al Lago ad Arona: musica, food e conto alla rovescia sul lungolago",
+   "day": "2026-12-29",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yRWdtMFF1TU9qUEx0N1lnWTRZTkdCS25RMGJPNDUyT1p5QTltaTBiYjdhaEtXX282WTE2Rm9raEtQbzRhNWM4UnhGRE01ZWZBYmFlX245TTZBOElBVW5UNWVPSWh4LWdCTVNjbGtINlFvRDQ?oc=5",
+   "title": "PROSEGUE LA MAGIA DELLE FESTE",
+   "day": "2026-12-29",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGJNUWh2aXNuVjRKcEp3Qk5ISVV5Wkx4RjUyT0c3TGJwQWg5dWFJR3VBRDhtWkZUREUwbDd0akN0Qi1mYjFLLVZvRW56NTVpenNacFBBT296QnZJTmdzU1NzZFg5MFVoTDNDWkIySGlNamlJRXNac1hGVzFuWHV6SlZmaEZxM2phMnN2WmxOWVk4ZkZQRUVvLWVQZVB0aElvNFpqVW1wY2FYa0tUcXc?oc=5",
+   "title": "Aree protette del Ticino e Lago Maggiore, in arrivo otto operatori over 58",
+   "day": "2026-12-29",
+   "slug": "parchi-tra-ticino-e-lago-maggiore-attesi-otto-nuovi-addetti"
   }
  ],
  "events": [
@@ -1472,6 +1496,28 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14NjlpN0lQaFB3ay1aOEdPbUtIdks0XzVlVWx1TTR2SUFBaTFnaWFvUDdGV3ZzbnlpX0FzOFV3cGwtVUVaQ0pjMGgzemg3R283d1VsQTBPU180ejY5UjJtRFBfRS1iTkk?oc=5",
    "source": "notizie",
    "sourceName": "il Tacco di Bacco"
+  },
+  {
+   "title": "Capodanno al Lago ad Arona: musica, food e conto alla rovescia",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Arona",
+   "place": "Lungolago",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGt5SEwyaFc2VDdaNDRBeThkYUlvTklkenVzZmFBbEVjY04tWV9kOGdNM0V3THBCWlBWUlk0aEFsLVZZZzM5R3FHUmJLZ2ZobXRJRHRqTXVsUkVYZUI1Z25IaVV1VHVyellwTU8wV2hYTmdvdkE?oc=5",
+   "source": "notizie",
+   "sourceName": "NovaraToday"
+  },
+  {
+   "title": "Visita di Capodanno alla statua del San Carlone",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Arona",
+   "place": "Statua del San Carlone",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTi1VcC0tMVowZ2NaTDBWX3l6RGRUOFZwcDRramQ0c3l6Yms1dFBqNWswTzRnUGxGc09VRFU5QlE5QnNwNDN5UHVleFVMdUxPSHJqRTlrSEt5RnN0VGZxeUNjOVFYTXlKMVdRWXlscTZZWTJBS2IyM2UwU1RiS1N0T082akpFRlpIVjRRbFpKZ0NDQQ?oc=5",
+   "source": "notizie",
+   "sourceName": "Ticino Notizie"
   }
  ],
  "evSeen": [
@@ -1713,6 +1759,15 @@
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvUFdod2ZnNXFFZlpJT1hmWVZTZ3hYcWVQNkMxRmczWDVVdUlPZTRWR2FGWUR2dS0xNnJFcVNITTFWWm5GMENVZjNXeWpWSDBXSnZlMWpOaS1aVEdsWlhRVlQ1eF84aWViZ1pKMWk3Q1g?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFdZamFIOVdBSGpleVdHdC01aVQzMk53YlNIM2ZTdE9haWZhT3dhMktQSjBCNXk1X3g0QXRzaThVclNsbU5fcVpEVURoM0RzME5wUUxiYW5pc3ZwZDhpU2JITnBFLWlJWk9nS1RkN292dzRfX3FpRVhzZldFWW1HZHBTVjF0cGtrUmxMUGpZWWVrVjNQQ1libHFvSnVXZ3hxd0UtbEl6T2VlX0NMa0UwdjhyRTJxSmxlOW9jYg?oc=5",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnBWWnBOQVpqQ1pESGY1eWtjRzFmQjBDQUE4a1V2T2xaMnk1WlF4Q3ZqWE82VEY4ZV8zNkppNFlSS3JxSnd5MjNhZXFBYkhsbjUtQ3AxZlNMS0Q1ZVJMeW44d1Z4SEg2NDBHLWlvVG1xUXZLbzJKdktKZXFjOV9lVzZUNXpLNzg5V3Q4THdiN1ZzQkFxUzlrdkxNUHh5S3hiak1n?oc=5",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdENhbXZOOEcxejdYcnJ2S01WY1BfTDdBYXg0aGRHX1RfbVg3VXFxb2oyQ09DOGxKZXpLVVBDdjNRR282TkN4YWJtRmh5T0k2TDFqVzA1UG9zRlZnU0kwM1dyejhBVm5iSFB0NU1BeWpNUTFIdGp3LTY4WnhQNm1lNEJYMGJXQUozRGdB?oc=5"
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdENhbXZOOEcxejdYcnJ2S01WY1BfTDdBYXg0aGRHX1RfbVg3VXFxb2oyQ09DOGxKZXpLVVBDdjNRR282TkN4YWJtRmh5T0k2TDFqVzA1UG9zRlZnU0kwM1dyejhBVm5iSFB0NU1BeWpNUTFIdGp3LTY4WnhQNm1lNEJYMGJXQUozRGdB?oc=5",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCWGt5SEwyaFc2VDdaNDRBeThkYUlvTklkenVzZmFBbEVjY04tWV9kOGdNM0V3THBCWlBWUlk0aEFsLVZZZzM5R3FHUmJLZ2ZobXRJRHRqTXVsUkVYZUI1Z25IaVV1VHVyellwTU8wV2hYTmdvdkE?oc=5",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTi1VcC0tMVowZ2NaTDBWX3l6RGRUOFZwcDRramQ0c3l6Yms1dFBqNWswTzRnUGxGc09VRFU5QlE5QnNwNDN5UHVleFVMdUxPSHJqRTlrSEt5RnN0VGZxeUNjOVFYTXlKMVdRWXlscTZZWTJBS2IyM2UwU1RiS1N0T082akpFRlpIVjRRbFpKZ0NDQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdC1Bd1lpY1dWSU1XNTBON29ISF9yeE44NXk5Q0hmbzBrSllCTzhFOHZpN0FUd2xBV2JwZ1Bwcl9sN2lqcFUtb3JGWFMtaThLSEdudkcwVWZXemw1NUR3dWpZN1Ixc1RWMVFpUGdZeElHeEVOR1hqMkp6N0pmRXJ0T2Q3WXZMczZtclJxN29odi0yZjZLcmhoSEFpUXR2dGZnY0pKYTZ0QmEtWWJpSjNSdHBFYkNUdHZQSTVGc3pWeEhiVE5ZMXhOTTAycDVkaFBoT3VyYjBOWVVHUktPWV83ZkZfZGNvRG12?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGJNUWh2aXNuVjRKcEp3Qk5ISVV5Wkx4RjUyT0c3TGJwQWg5dWFJR3VBRDhtWkZUREUwbDd0akN0Qi1mYjFLLVZvRW56NTVpenNacFBBT296QnZJTmdzU1NzZFg5MFVoTDNDWkIySGlNamlJRXNac1hGVzFuWHV6SlZmaEZxM2phMnN2WmxOWVk4ZkZQRUVvLWVQZVB0aElvNFpqVW1wY2FYa0tUcXc?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEk4R0RCdXRSZEhxdFBRSzdndjVaWnNhUzkwXzEyQWs1Mk5uMTR3THM4a19KTXdkNGVvTHJ0clJldFZJVXdsbzFZQzNqNHAwS1BkT0E0OGpBbUdZZl9hTDMzZHAwdUhKdDZWWUpnaXZmM2d3TU1NTGdXMWl1QndIUGY0aVU1Y2d5djlwVFRQQ0YtZXdUeVNN?oc=5",
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOGp0b0k2SWI2a2phMWxkbWJpenFNcHJMVWd5Qkpma2xTT29hLWNsWlpmZ0ZXNUdLZnJzVlNseHQ0dlRnRWs4OU1GTnVzU1Rjb3VSYlpTUmNxUTRJalJQS2RvelpSR0JGQmJEU2VVRjdmSUk4T2tLWGs5akhaTjVQRzJ1YTZfTWdhemlENW1nXzVhNDlCTjF1QklxWFVFSy1BLWRuWTVfRld3LW9Icm9iVFNBMWM3SkF5WGV1S0RqTGJsc0hMUmJybGRfWWltS3hCS01xWDN2Vm1KNnlhOTh0VkdzWlBvQXly?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczJDUWRrbXZxNW1nbTZGLXJuOEduQ280WmJDX3U2ODJWTG1MVVpkNlNTSXV3dGY3Z0hLN0doYVFxaXVhZ0h3cGxPV2NxU0lDN1ZvdTRNWWZDS3FVbC1OVGtzZ2dvWVExWmhXZ2kwdG5RS0tqRmp3WjhpRFVJdjcxRnVocXZEODc4MUxXc1JZd21wR0VTVGU4?oc=5",
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yRWdtMFF1TU9qUEx0N1lnWTRZTkdCS25RMGJPNDUyT1p5QTltaTBiYjdhaEtXX282WTE2Rm9raEtQbzRhNWM4UnhGRE01ZWZBYmFlX245TTZBOElBVW5UNWVPSWh4LWdCTVNjbGtINlFvRDQ?oc=5",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczVFV0pYSTNsTmhwYVc4QklEcnpGcjc0YUl2aXp3Nl81YTZtcDJObTJvWlhValpYMk90Um4xWWVGSEQtZWV0alFVMmhTTE5Bc0VrNUdGMmxSZEIyQ2MyRzNoWEhrTEdEN3VVVFVOQ25QOXA0bWdHQ3d0OVFiWThfenU3TGsyUm_SAYgBQVVfeXFMT290ck1EYk1KQlJ1TEI5MC1qaThiRTZ1cmR4d1Etd0hVQjJlaTkxSlJ0a3ZpNVFXYUdFcjU5UVlqRFhJN2FHNXZUOFZTSlI3c3ZLUGg3Ym5kbTFkcjBZd1d1ckM5ZzNRNjYycUVCYlJQTWt2NEEtQVdYenFlc0xOekxpOHppcDV2RA?oc=5"
  ]
 }
