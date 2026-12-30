@@ -8,6 +8,7 @@ image: "/img/loc-verbania.jpg"
 source: "Eco Risveglio"
 sourceUrl: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWVkwcjZRUWtTOURITmhQNjVyc2JYZ1Zqd3MzWWVwcHBCX2JsYk9nUUNvTjdlN01aY2pRU1MxcXdFblIwWVFVQkhHMzI1U196TmIwTHZDMjFaWTlMRjJONGVqcHdfRHF3by12MmlMM0RGMzlCcHpVdWJtNEx0Y21mZE1oMHl4WlVxVFVXVm9vZkliVUxmb29SSXRyQmhRS0tQeTZzdkFweFFfdXJWQlNPTGlR?oc=5"
 news: true
+draft: true
 ---
 Due elementi opposti si incontrano sul Lago Maggiore. Emilio Alberti porta a Verbania una proposta che mette in dialogo l'acqua e il fuoco.
 
