@@ -1523,6 +1523,12 @@
    "title": "Un grande parco di 17 ettari accanto alla Rocca di Arona: 1,3 milioni per l’ex cava Fogliotti",
    "day": "2026-12-30",
    "slug": "arona-per-l-ex-cava-fogliotti-si-parla-di-un-grande-parco"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+   "title": "Capodanno in piazza a Verbania, Cannobio, Omegna, Arona, Lesa e Orta S. Giulio",
+   "day": "2026-12-30",
+   "skipped": true
   }
  ],
  "events": [
@@ -1624,6 +1630,61 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVRKZFp0UlJYbjB6X1NBVWg5TktLdnViTF9WQ0xHYmZuMGc1NllkMjZrLWxBdUktcnh4ZVFZQWFfYzF1cG5ueU5rWkxESGF5QnZSLXNPQWwxNHVhbmdqQzVrTks3eExrR3EtTGJaVjYyTVJQUTBRVE9xWlpjdkhmaGEyN2l5U1VTN3JjYnVYWmlrb0FjREotcmZXZ01rdVNhUzlPSUU2eld2dnl40gGPAUFVX3lxTE0wUU9XbnZDOHNHY3VlNUp2VzVQaHNReG1YZEVqa0JGem9fQ090M1pUNm5aRFdMekxpOFU1Z1k2VFN6RGk5dHJ2V0czUmxTNGhSWjlXNDdBM3FmTWJmRWRnRmw1MVBoMXZXcnlja2N2dU03NHdHdW1ySDJfeFNDT0F1OGYxN1NjQUtIU1RfRTZn?oc=5",
    "source": "notizie",
    "sourceName": "Leggo.it"
+  },
+  {
+   "title": "Capodanno in piazza a Verbania",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Verbania",
+   "place": "In piazza",
+   "sponda": "stresa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+   "source": "notizie",
+   "sourceName": "VCO Azzurra TV"
+  },
+  {
+   "title": "Capodanno in piazza ad Arona",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Arona",
+   "place": "In piazza",
+   "sponda": "stresa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+   "source": "notizie",
+   "sourceName": "VCO Azzurra TV"
+  },
+  {
+   "title": "Capodanno in piazza a Lesa",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Lesa",
+   "place": "In piazza",
+   "sponda": "stresa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+   "source": "notizie",
+   "sourceName": "VCO Azzurra TV"
+  },
+  {
+   "title": "Capodanno in piazza a Omegna",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Omegna",
+   "place": "In piazza",
+   "sponda": "stresa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+   "source": "notizie",
+   "sourceName": "VCO Azzurra TV"
+  },
+  {
+   "title": "Capodanno in piazza a Orta San Giulio",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "town": "Orta San Giulio",
+   "place": "In piazza",
+   "sponda": "stresa",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+   "source": "notizie",
+   "sourceName": "VCO Azzurra TV"
   }
  ],
  "evSeen": [
@@ -1892,6 +1953,9 @@
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVRKZFp0UlJYbjB6X1NBVWg5TktLdnViTF9WQ0xHYmZuMGc1NllkMjZrLWxBdUktcnh4ZVFZQWFfYzF1cG5ueU5rWkxESGF5QnZSLXNPQWwxNHVhbmdqQzVrTks3eExrR3EtTGJaVjYyTVJQUTBRVE9xWlpjdkhmaGEyN2l5U1VTN3JjYnVYWmlrb0FjREotcmZXZ01rdVNhUzlPSUU2eld2dnl40gGPAUFVX3lxTE0wUU9XbnZDOHNHY3VlNUp2VzVQaHNReG1YZEVqa0JGem9fQ090M1pUNm5aRFdMekxpOFU1Z1k2VFN6RGk5dHJ2V0czUmxTNGhSWjlXNDdBM3FmTWJmRWRnRmw1MVBoMXZXcnlja2N2dU03NHdHdW1ySDJfeFNDT0F1OGYxN1NjQUtIU1RfRTZn?oc=5",
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmV5bW91bnZmcnJPLXVab3Z4YWNfSXNjYm5XVDJKekdQQ2h2dV9IZDdvbGh3Z1VLTVZuQ0RNVFA4WEJHeGtlcTc1azBRRlhXZHhzNTZEM0c3R2pSOVpZb1BfYmtxMUFHSUFRbmRNVTViWTVqaDR0eU00M1VLLVUzdjBFeUNVVHM4bVBTZXdwZWVGRHd0cXVtUnNXeFJQb3liNzFncndNak9tLURDRjNaNXFVaw?oc=5",
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2FqQThVMDZKZTJZdF94R2tCdlZtZmtPVzBmNkN4V2E0WUxQdFp0NlV1dmtlcGdqTWRMRENrNElhQmtzamZoRGxJOVh5eFVzdWplVm9mXy1XRV9oOFNYcUJvSWxORFYwYl9UaE5wSFVibXVya3ZIWTdIMjI0VUxQRjRRUGNjcll5MlZXaU12a1RZdEE20gGWAUFVX3lxTE05dEtuZ1J5UkJ1VC1RSEdFeUlVSjg5dFpBSHpiZm55NmZtcUp0RG9oMnB2VEJKR2l2dWdiMHpIX3FaeE5uczJLa0tZN2k4c20wcTFmZTZlclVZbnJwV3F0YklNWEt6OUNoTmNyMzRYZ2FGOWxaZW50blg3ckllT24yaDRLU3BxYm41bDc0UjAxclRaYU44Zw?oc=5",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdDRoQjY5N0RWRHNsYjZveG9RSTBpZHZ0b3NxZlI1ZEpHNnNid0FwS2FLcnRyUXBlVmM1VEY5WFU3M0FUUlJxaHRid3lFNi1RUXVZSjBTOXExTW1wNzdPenMzcm5lMlprNlRXemtoOUd2N0hkVVZIZGdyUmdnNVNvQw?oc=5"
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdDRoQjY5N0RWRHNsYjZveG9RSTBpZHZ0b3NxZlI1ZEpHNnNid0FwS2FLcnRyUXBlVmM1VEY5WFU3M0FUUlJxaHRid3lFNi1RUXVZSjBTOXExTW1wNzdPenMzcm5lMlprNlRXemtoOUd2N0hkVVZIZGdyUmdnNVNvQw?oc=5",
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjAxVlBIai1haVRIclpNem5NcXNqY1ZfdUh2WXR1VkdHWldhRndNRWVtb0MtbGsxeklsOFhaMEttWFVUTWY0cjl5Z0tPZnVhYVZUbnFJQnJmem9ZZzZXTGIyVm1ldm91QkNZUUZNbDZwYTNmMFM4bUlReGZWa1JjWFJFWWpIbEdOcXhFd05Fd1FNRTAxSURJZFB3Y3FBcTA?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzF5dkI3SGFuOVh3OTUtU05xdHlUNG1VOUNRZHRoZHhkZHRxS3R5Tm0wbXhONWQzVXpoZ3Y1OWJYU21GVF9vV3pFMmo4ZjZpNTRlWndldWRsTlc3MmpuSnRjUEk3UjNiM3ZHQ1cyck5oRXdnYVV0cTRHZnJNaEJGTGZ1QWVReGRtQzVnOGhnQUtXV1V5YlFMUGV6TkF0VDJhX1BSQ0JXUQ?oc=5"
  ]
 }
