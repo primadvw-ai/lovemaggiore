@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:21:08.473Z",
+ "updated": "2026-12-30T16:04:42.632Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -738,7 +738,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -751,7 +751,7 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -819,6 +819,19 @@
    "end": "2027-01-01",
    "place": "Statua di San Carlo, ore 14-17",
    "source": "redazione"
+  },
+  {
+   "id": "capodanno-al-san-carlone-riapre-il-colosso-2027-01-01",
+   "category": "cultura",
+   "title": "Capodanno al San Carlone: riapre il colosso",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Arona",
+   "place": "San Carlone",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVRKZFp0UlJYbjB6X1NBVWg5TktLdnViTF9WQ0xHYmZuMGc1NllkMjZrLWxBdUktcnh4ZVFZQWFfYzF1cG5ueU5rWkxESGF5QnZSLXNPQWwxNHVhbmdqQzVrTks3eExrR3EtTGJaVjYyTVJQUTBRVE9xWlpjdkhmaGEyN2l5U1VTN3JjYnVYWmlrb0FjREotcmZXZ01rdVNhUzlPSUU2eld2dnl40gGPAUFVX3lxTE0wUU9XbnZDOHNHY3VlNUp2VzVQaHNReG1YZEVqa0JGem9fQ090M1pUNm5aRFdMekxpOFU1Z1k2VFN6RGk5dHJ2V0czUmxTNGhSWjlXNDdBM3FmTWJmRWRnRmw1MVBoMXZXcnlja2N2dU03NHdHdW1ySDJfeFNDT0F1OGYxN1NjQUtIU1RfRTZn?oc=5",
+   "source": "notizie",
+   "sourceName": "Leggo.it"
   },
   {
    "id": "capodanno-visita-guidata-all-eremo-di-santa-caterina-del-sasso-2027-01-01",
