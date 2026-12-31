@@ -1529,6 +1529,42 @@
    "title": "Capodanno in piazza a Verbania, Cannobio, Omegna, Arona, Lesa e Orta S. Giulio",
    "day": "2026-12-30",
    "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjZSaW5Oc1pJUTFWQkRmdGxxeVBxVWpydDhHWUJocW9fOG1VSGxZY19wLWFVT3MzNEVQQkhGSWg2QVNFQkczdFhUSkVfUlhrZHQtUzhZWk1BaVVqLXhLTFV6Q0xUcXBPeTk3VWwwbFVJdGpFNU03OVRRa2h0NUlZM1pqSEg0bVYtekdnbW1TVS1sbXU0MG5JMTNOc3BpX0lMSV80ZFQ1OFFlTDY2QVltdjl3bXpUdnc?oc=5",
+   "title": "Sabato 2 gennaio a Verbania manifestazione unitaria e pacifica per Cuba",
+   "day": "2026-12-31",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOFFDSklKN3JCSDJwUGpTTVJPeEZWdjlhM0lBZEJ1Yml6Z0wybWQ2bVQtX1ZBU0czcjF6ZHFONFR2cUpJOGtvZVNPTGthVWNXZVFIS3hNbUJWVElQV2QxczRfRVFPbVp3WUktRXQtUVhjdEJxbmw3TTJud1VtWWVueHdZdTBsT0JGZWdnTzJpUGZaX0E2RWd1Zmc5akdPYWdDNkN5eWJVQ2JQLXU2TG5EVGU4TG9yaFRUR0dKZ0dveWZnWVhLUnNwdTNWeVhaUHp3?oc=5",
+   "title": "Verbania, l’idea dei 5 Stelle: “Pannelli fotovoltaici in piazza fratelli Bandiera”",
+   "day": "2026-12-31",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd3pNVGc1bnpFVWUyOXVXaTFQNjVUTEJXbHVfdnJGczlUVld4QWY0a2NsSTBiVXd2MnNhTWZ3QTRITm04WDZrOEc4b2pKRTljclJyV2ctZW12LVFXcXVhME5mRGNQNjVQQkhxOWNJVEFJWlFrVUZXVjFLTUl3TlJMeU1KQnBuVEgtZWREbFVDT3d2eDZtZnBsZUQ2RkhUcjkzbjdKb2V0Z1VVVHUweEtzWjBDcGd5RWtha0kyZ0FBT0pDbl9ESGs5T1FUdlprd2VrRkpTVzh3?oc=5",
+   "title": "Capodanno 2027: dove festeggiare a Vercelli, Novara, Biella e Verbania",
+   "day": "2026-12-31",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVBCbjNRNFRhTjNKUHRMTTZFQThZV2IwMXhnNFRTUUpIaTNISnFwX3JBaXRDa2Foc2ZxbTdQc2h5b1cwbl9pRmhkLXhSeGNYNG00N3N4alpoQzd6WjdGMEY4OEcyWUtpVTh3dzlQN1VYbFMzZ2l3M1dLM1duSFM3SW5xSFlaZTZrX01RekZ6bUNGYzBXbWxJd21ud281ZzRtWC1iUWM5WkIwMlpjTTd2aFpjNWJMMnZNaEVHQTRhMA?oc=5",
+   "title": "Capodanno sul Lago Maggiore, sospese otto corse dei traghetti tra Laveno e Intra",
+   "day": "2026-12-31",
+   "slug": "traghetti-intra-laveno-a-capodanno-saltano-otto-corse"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUnVkTXAySmc2ZVRsdGlZNFNKUnZzWkctZnR6QXJhNDYxc1g5R1ZuM3g2UG4weU4ybVZSS2YtZ3lHMG5la0dYMHlLdFFrMGRiQ1dYek9kem52dGJiQ2oweW9xZEJLSHB5cDAyMmhPazBURHk2ejMxME5SMDhTS09ZWDA5LTZIR2lWN3dSQTBVemhERDUyb3V6ZzhUd2lQSzR0?oc=5",
+   "title": "Crociere serali, trenini e visite teatralizzate tra Lago Maggiore e Lago d'Orta: il calendario di \"Voci e Luci\" sui laghi",
+   "day": "2026-12-31",
+   "slug": "voci-e-luci-sui-laghi-maggiore-e-d-orta-esperienze-in-battello-in-tren"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUZ2bjI4YnF2Z29qVFNTUTdPeGFjUUFRa1dQdlhqZkg4NW9TUF9VSldSMjVmQmd5RGFWbXFBbGliSkhhcDBoeE1FWWdkYnk2WVlnSHhBcWtmRi1jNEpPZC1YM2tsQl9qUEZIVWxrOG9oZm5HTW5STk8xMnUwbl9Bb01MUWxsZ1k5Q2ZydEwzVU9wT1hTckFmRmxhbkFqZ2hhQXJmWGRZQndqYzBBN04yODY0VXNCVGdoQmVWNVc5TUhJOFJnTGMzVFFGWDA?oc=5",
+   "title": "Da Orta ad Arona la festa è in piazza con musica dal vivo, brindisi e dj set",
+   "day": "2026-12-31",
+   "slug": "capodanno-all-aperto-ad-arona-e-a-orta-si-brinda-in-piazza"
   }
  ],
  "events": [
@@ -1683,6 +1719,17 @@
    "place": "In piazza",
    "sponda": "stresa",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
+   "source": "notizie",
+   "sourceName": "VCO Azzurra TV"
+  },
+  {
+   "title": "Manifestazione unitaria e pacifica per Cuba",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "town": "Verbania",
+   "place": "",
+   "sponda": "verbania",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjZSaW5Oc1pJUTFWQkRmdGxxeVBxVWpydDhHWUJocW9fOG1VSGxZY19wLWFVT3MzNEVQQkhGSWg2QVNFQkczdFhUSkVfUlhrZHQtUzhZWk1BaVVqLXhLTFV6Q0xUcXBPeTk3VWwwbFVJdGpFNU03OVRRa2h0NUlZM1pqSEg0bVYtekdnbW1TVS1sbXU0MG5JMTNOc3BpX0lMSV80ZFQ1OFFlTDY2QVltdjl3bXpUdnc?oc=5",
    "source": "notizie",
    "sourceName": "VCO Azzurra TV"
   }
@@ -1956,6 +2003,15 @@
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdDRoQjY5N0RWRHNsYjZveG9RSTBpZHZ0b3NxZlI1ZEpHNnNid0FwS2FLcnRyUXBlVmM1VEY5WFU3M0FUUlJxaHRid3lFNi1RUXVZSjBTOXExTW1wNzdPenMzcm5lMlprNlRXemtoOUd2N0hkVVZIZGdyUmdnNVNvQw?oc=5",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjAxVlBIai1haVRIclpNem5NcXNqY1ZfdUh2WXR1VkdHWldhRndNRWVtb0MtbGsxeklsOFhaMEttWFVUTWY0cjl5Z0tPZnVhYVZUbnFJQnJmem9ZZzZXTGIyVm1ldm91QkNZUUZNbDZwYTNmMFM4bUlReGZWa1JjWFJFWWpIbEdOcXhFd05Fd1FNRTAxSURJZFB3Y3FBcTA?oc=5",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhKZUp3V0syYjMteGxoQ1FwTlBtTVQtdTdSbWhDU29QUjR1QkVTaC1XT3NtVmVwcVR5RzRuMTEtTndJNTd1S1cwMDlnbXNhbXd4VU1QRTNETUJ0Zjk5X0lkOEhKb0JCdTFLclpPNHhRQlNCeUI2a1pSYkF2dnd0T2RLOWpOcUkxalloYnNRdG1IUHJ1ZDdDSDNpSXhMaGFzT1pNZHlVVkxTT1dGVFNZZmFZdWprY2RIM2c?oc=5",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzF5dkI3SGFuOVh3OTUtU05xdHlUNG1VOUNRZHRoZHhkZHRxS3R5Tm0wbXhONWQzVXpoZ3Y1OWJYU21GVF9vV3pFMmo4ZjZpNTRlWndldWRsTlc3MmpuSnRjUEk3UjNiM3ZHQ1cyck5oRXdnYVV0cTRHZnJNaEJGTGZ1QWVReGRtQzVnOGhnQUtXV1V5YlFMUGV6TkF0VDJhX1BSQ0JXUQ?oc=5"
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzF5dkI3SGFuOVh3OTUtU05xdHlUNG1VOUNRZHRoZHhkZHRxS3R5Tm0wbXhONWQzVXpoZ3Y1OWJYU21GVF9vV3pFMmo4ZjZpNTRlWndldWRsTlc3MmpuSnRjUEk3UjNiM3ZHQ1cyck5oRXdnYVV0cTRHZnJNaEJGTGZ1QWVReGRtQzVnOGhnQUtXV1V5YlFMUGV6TkF0VDJhX1BSQ0JXUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjZSaW5Oc1pJUTFWQkRmdGxxeVBxVWpydDhHWUJocW9fOG1VSGxZY19wLWFVT3MzNEVQQkhGSWg2QVNFQkczdFhUSkVfUlhrZHQtUzhZWk1BaVVqLXhLTFV6Q0xUcXBPeTk3VWwwbFVJdGpFNU03OVRRa2h0NUlZM1pqSEg0bVYtekdnbW1TVS1sbXU0MG5JMTNOc3BpX0lMSV80ZFQ1OFFlTDY2QVltdjl3bXpUdnc?oc=5",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSGEyazlqZ1dMNGM0RG5aNjVPNVdkLVpZa05TUlNkTWpsTGQ5TWRWWnd6TUQ0aWdwOGdxS1dGUllkd204c0RRVG5vTGRqd285MzZJZk5lblROOXpYWXV6Z1h5Tl9odHBnUTV3a2pQZWIybmt1aUJMQm1ER1lBQ3FMdVNGV2tBVDRNUF9yS3BoeVBrRlRBTDV0eDJnM0t5NXRVR05MTXRmUVp1elYzS1huTmt5TFZXZUYzYkgwZjI2Y3Y1UFRCOXhsN1FB?oc=5",
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOFFDSklKN3JCSDJwUGpTTVJPeEZWdjlhM0lBZEJ1Yml6Z0wybWQ2bVQtX1ZBU0czcjF6ZHFONFR2cUpJOGtvZVNPTGthVWNXZVFIS3hNbUJWVElQV2QxczRfRVFPbVp3WUktRXQtUVhjdEJxbmw3TTJud1VtWWVueHdZdTBsT0JGZWdnTzJpUGZaX0E2RWd1Zmc5akdPYWdDNkN5eWJVQ2JQLXU2TG5EVGU4TG9yaFRUR0dKZ0dveWZnWVhLUnNwdTNWeVhaUHp3?oc=5",
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd3pNVGc1bnpFVWUyOXVXaTFQNjVUTEJXbHVfdnJGczlUVld4QWY0a2NsSTBiVXd2MnNhTWZ3QTRITm04WDZrOEc4b2pKRTljclJyV2ctZW12LVFXcXVhME5mRGNQNjVQQkhxOWNJVEFJWlFrVUZXVjFLTUl3TlJMeU1KQnBuVEgtZWREbFVDT3d2eDZtZnBsZUQ2RkhUcjkzbjdKb2V0Z1VVVHUweEtzWjBDcGd5RWtha0kyZ0FBT0pDbl9ESGs5T1FUdlprd2VrRkpTVzh3?oc=5",
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUZ2bjI4YnF2Z29qVFNTUTdPeGFjUUFRa1dQdlhqZkg4NW9TUF9VSldSMjVmQmd5RGFWbXFBbGliSkhhcDBoeE1FWWdkYnk2WVlnSHhBcWtmRi1jNEpPZC1YM2tsQl9qUEZIVWxrOG9oZm5HTW5STk8xMnUwbl9Bb01MUWxsZ1k5Q2ZydEwzVU9wT1hTckFmRmxhbkFqZ2hhQXJmWGRZQndqYzBBN04yODY0VXNCVGdoQmVWNVc5TUhJOFJnTGMzVFFGWDA?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVBCbjNRNFRhTjNKUHRMTTZFQThZV2IwMXhnNFRTUUpIaTNISnFwX3JBaXRDa2Foc2ZxbTdQc2h5b1cwbl9pRmhkLXhSeGNYNG00N3N4alpoQzd6WjdGMEY4OEcyWUtpVTh3dzlQN1VYbFMzZ2l3M1dLM1duSFM3SW5xSFlaZTZrX01RekZ6bUNGYzBXbWxJd21ud281ZzRtWC1iUWM5WkIwMlpjTTd2aFpjNWJMMnZNaEVHQTRhMA?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUnVkTXAySmc2ZVRsdGlZNFNKUnZzWkctZnR6QXJhNDYxc1g5R1ZuM3g2UG4weU4ybVZSS2YtZ3lHMG5la0dYMHlLdFFrMGRiQ1dYek9kem52dGJiQ2oweW9xZEJLSHB5cDAyMmhPazBURHk2ejMxME5SMDhTS09ZWDA5LTZIR2lWN3dSQTBVemhERDUyb3V6ZzhUd2lQSzR0?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWVobkNvWXF5d1FoQkpqU0lyTkc0ckpKcUwxeEdKa2JqcDQyc0VqZ0hSd01XbTJXa0hFRGJnSG4zOTRpOEJBUFdPMG93RGtVNC05YVNKWnZNQXNqLVZaTHNCQWI5YzYtR1dCd3RZeFItUFdVbEo1YldkX1ZaWXhDNUp3ejNOdERsaWRKRjlhSW5DWi14TDhzQ3ZfTElaemw3dGpYcjNxQ0lmU1prY3VwdG50N1dZSFN1a3M5dWg2MA?oc=5",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN052eVc0VW5SUjJ5OHZsSE1yWERxdlloS1NRcjFvOWNVNjVhUFQtRF9qS1hXSlU1WFZvLWFrZExObGJoWHZRcmFBVDM4UTgyUW5xSmVpWS1McUVZMi1LdTFFVUl3Xzg3XzR4U1N1dF9wREs4Wm1MdktXWUJlT29OM0ViQkZxOGRPdDd4MGFENngxMDRF?oc=5"
  ]
 }
