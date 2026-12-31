@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:17:13.143Z",
+ "updated": "2026-12-31T11:37:43.325Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -829,7 +829,7 @@
    "town": "Leggiuno",
    "place": "Leggiuno",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2ephp/evento/lucine-di-natale",
+   "url": "https://www.in-lombardia.it/evento/lucine-di-natale",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -842,7 +842,7 @@
    "town": "Laveno",
    "place": "Piazza Caduti del Lavoro, Laveno Mombello",
    "sponda": "lombarda",
-   "url": "https://www.in-lombardia.it/index%2Ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
   },
@@ -962,6 +962,19 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjZSaW5Oc1pJUTFWQkRmdGxxeVBxVWpydDhHWUJocW9fOG1VSGxZY19wLWFVT3MzNEVQQkhGSWg2QVNFQkczdFhUSkVfUlhrZHQtUzhZWk1BaVVqLXhLTFV6Q0xUcXBPeTk3VWwwbFVJdGpFNU03OVRRa2h0NUlZM1pqSEg0bVYtekdnbW1TVS1sbXU0MG5JMTNOc3BpX0lMSV80ZFQ1OFFlTDY2QVltdjl3bXpUdnc?oc=5",
    "source": "notizie",
    "sourceName": "VCO Azzurra TV"
+  },
+  {
+   "id": "i-ricordi-della-soffitta-ad-arona-2027-01-03",
+   "category": "altro",
+   "title": "I Ricordi della Soffitta ad Arona",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "town": "Arona",
+   "place": "Arona",
+   "sponda": "arona",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBSFh0dldpZXBYc296bjRkaWd0eV8zNXQ5TjhxOE9SOHF0ZnBWLTE3YjF4ZzRRdV9WLUdER1FvR0p1ekxuTDBjdVFmNlpLM1hIWUE2MUhJSTNPbGdfckZLUVJ1Qk9EMGxDSWZaNnJ1QQ?oc=5",
+   "source": "notizie",
+   "sourceName": "Notizia Oggi.it"
   },
   {
    "id": "visita-guidata-al-san-carlone-2027-01-04",
