@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:41:02.586Z",
+ "updated": "2027-01-02T06:07:18.325Z",
  "events": [
   {
    "id": "isole-di-luce-isola-bella-e-isola-dei-pescatori-2026-12-04",
@@ -756,19 +756,6 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "capodanno-a-pallanza-verbania-saluta-il-2027-2026-12-31",
-   "category": "cultura",
-   "title": "Capodanno a Pallanza: Verbania saluta il 2027",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "town": "Verbania",
-   "place": "Lungolago di Pallanza",
-   "sponda": "verbania",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkNVeWpHU2ExWWZKSFd5ei1tYlY4N1VEcDc2N2Z3VDRDeV9Taml0Wkg2dUd6NzREWDRZbFZTbkNaTUg4T2UzRDV0RWpSSzdES2p5dkZ1MkdLaVduWTlLWlBDQ1JIaXAzWWpNV2lZSEFZVHdqcUhXXzFkMmViUVJoN0dvM2FadGRRT1JOZTJn?oc=5",
-   "source": "notizie",
-   "sourceName": "Verbania Milleventi"
-  },
-  {
    "id": "il-sacro-fuoco-2026-12-31",
    "category": "altro",
    "title": "Il Sacro Fuoco",
@@ -819,45 +806,6 @@
    "url": "https://www.in-lombardia.it/evento/presepe-sommerso-laveno-mombello-0",
    "source": "inlombardia",
    "sourceName": "in-Lombardia"
-  },
-  {
-   "id": "capodanno-al-san-carlone-cioccolata-calda-degli-alpini-di-arona-2027-01-01",
-   "category": "cultura",
-   "town": "Arona",
-   "sponda": "arona",
-   "url": "https://www.archeologistics.it/",
-   "sourceName": "Archeologistics",
-   "title": "Capodanno al San Carlone: cioccolata calda degli Alpini di Arona",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "place": "Statua di San Carlo, ore 14-17",
-   "source": "redazione"
-  },
-  {
-   "id": "capodanno-al-san-carlone-riapre-il-colosso-2027-01-01",
-   "category": "cultura",
-   "title": "Capodanno al San Carlone: riapre il colosso",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Arona",
-   "place": "San Carlone",
-   "sponda": "arona",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVRKZFp0UlJYbjB6X1NBVWg5TktLdnViTF9WQ0xHYmZuMGc1NllkMjZrLWxBdUktcnh4ZVFZQWFfYzF1cG5ueU5rWkxESGF5QnZSLXNPQWwxNHVhbmdqQzVrTks3eExrR3EtTGJaVjYyTVJQUTBRVE9xWlpjdkhmaGEyN2l5U1VTN3JjYnVYWmlrb0FjREotcmZXZ01rdVNhUzlPSUU2eld2dnl40gGPAUFVX3lxTE0wUU9XbnZDOHNHY3VlNUp2VzVQaHNReG1YZEVqa0JGem9fQ090M1pUNm5aRFdMekxpOFU1Z1k2VFN6RGk5dHJ2V0czUmxTNGhSWjlXNDdBM3FmTWJmRWRnRmw1MVBoMXZXcnlja2N2dU03NHdHdW1ySDJfeFNDT0F1OGYxN1NjQUtIU1RfRTZn?oc=5",
-   "source": "notizie",
-   "sourceName": "Leggo.it"
-  },
-  {
-   "id": "capodanno-visita-guidata-all-eremo-di-santa-caterina-del-sasso-2027-01-01",
-   "category": "cultura",
-   "title": "Capodanno: visita guidata all'Eremo di Santa Caterina del Sasso",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Lago Maggiore",
-   "place": "Eremo di Santa Caterina del Sasso",
-   "sponda": "lombarda",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMFVGMDB2a1U5aGFaQ1BjR0thNWJnSGpXMzJTR0dBSWYzVmpJUjY3RmZZSTk5U0JvWGItbkd1R3F4VllCd0xlekJyTnRCNjRZQ1BlMDlsdU9JRWtUYXZENTRDeHN0X2Q0WnVRN0ZWeko4OTlsWVQ1bTJXTVY3Qkl4Y24wdkI5ZzczLXRjbkt6M2R0WnY0dU1wSlRVZDZqTlVmcWZsdmtMUEZGdklwaTgweG1fVExNWEJtdFlHQlBpSHJlRmQwUFU1MG0zLXpDTm5vTE1oRDZtT3VHbHNwc1RncE1aZTIyaDlLb0RwVzFR?oc=5",
-   "source": "notizie",
-   "sourceName": "VerbanoNews"
   },
   {
    "id": "il-sacro-fuoco-2027-01-01",
@@ -912,45 +860,6 @@
    "sourceName": "in-Lombardia"
   },
   {
-   "id": "primo-dell-anno-con-visita-al-san-carlone-2027-01-01",
-   "category": "altro",
-   "title": "Primo dell'anno con visita al San Carlone",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Arona",
-   "place": "Statua del San Carlone",
-   "sponda": "arona",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14NjlpN0lQaFB3ay1aOEdPbUtIdks0XzVlVWx1TTR2SUFBaTFnaWFvUDdGV3ZzbnlpX0FzOFV3cGwtVUVaQ0pjMGgzemg3R283d1VsQTBPU180ejY5UjJtRFBfRS1iTkk?oc=5",
-   "source": "notizie",
-   "sourceName": "il Tacco di Bacco"
-  },
-  {
-   "id": "tuffo-di-capodanno-nel-lago-a-baveno-2027-01-01",
-   "category": "cultura",
-   "title": "Tuffo di Capodanno nel lago a Baveno",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Baveno",
-   "place": "",
-   "sponda": "stresa",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbG1mYl84bkxSNVZPSkVxR1Z3ZzFtOHdHRWw1TkFmVzFMUFVjbkF2VkU2MGFZNWxrbmZycXJWYWFfR2N5X3dYYVpZOHdLcUNnbDM5SG9aaE4wczdjeXZmQ0l1RUJaX0VMdEY3d0M1cEpzT05xelhuWXIyYnNEVEJvcU9nMGdqTFJoVkZrdEp5NWI?oc=5",
-   "source": "notizie",
-   "sourceName": "NovaraToday"
-  },
-  {
-   "id": "visita-di-capodanno-alla-statua-del-san-carlone-2027-01-01",
-   "category": "cultura",
-   "title": "Visita di Capodanno alla statua del San Carlone",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "town": "Arona",
-   "place": "Statua del San Carlone",
-   "sponda": "arona",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTi1VcC0tMVowZ2NaTDBWX3l6RGRUOFZwcDRramQ0c3l6Yms1dFBqNWswTzRnUGxGc09VRFU5QlE5QnNwNDN5UHVleFVMdUxPSHJqRTlrSEt5RnN0VGZxeUNjOVFYTXlKMVdRWXlscTZZWTJBS2IyM2UwU1RiS1N0T082akpFRlpIVjRRbFpKZ0NDQQ?oc=5",
-   "source": "notizie",
-   "sourceName": "Ticino Notizie"
-  },
-  {
    "id": "visite-al-san-carlone-per-le-feste-2027-01-01",
    "category": "altro",
    "title": "Visite al San Carlone per le feste",
@@ -964,6 +873,45 @@
    "sourceName": "VareseNews"
   },
   {
+   "id": "il-sacro-fuoco-2027-01-02",
+   "category": "altro",
+   "title": "Il Sacro Fuoco",
+   "start": "2027-01-02",
+   "end": "2027-03-29",
+   "town": "Maccagno",
+   "place": "via Leopoldo Giampaolo, 1 - Maccagno con Pino e Veddasca",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/evento/il-sacro-fuoco",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "la-capostipite-2027-01-02",
+   "category": "altro",
+   "title": "La Capostipite",
+   "start": "2027-01-02",
+   "end": "2027-01-10",
+   "town": "Laveno",
+   "place": "Lungolago Perabò 5, Cerro di Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/la-capostipite",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
+   "id": "lucine-di-natale-2027-01-02",
+   "category": "altro",
+   "title": "Lucine di Natale",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "town": "Leggiuno",
+   "place": "Leggiuno",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/lucine-di-natale",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
+  },
+  {
    "id": "manifestazione-unitaria-e-pacifica-per-cuba-2027-01-02",
    "category": "altro",
    "title": "Manifestazione unitaria e pacifica per Cuba",
@@ -975,6 +923,19 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjZSaW5Oc1pJUTFWQkRmdGxxeVBxVWpydDhHWUJocW9fOG1VSGxZY19wLWFVT3MzNEVQQkhGSWg2QVNFQkczdFhUSkVfUlhrZHQtUzhZWk1BaVVqLXhLTFV6Q0xUcXBPeTk3VWwwbFVJdGpFNU03OVRRa2h0NUlZM1pqSEg0bVYtekdnbW1TVS1sbXU0MG5JMTNOc3BpX0lMSV80ZFQ1OFFlTDY2QVltdjl3bXpUdnc?oc=5",
    "source": "notizie",
    "sourceName": "VCO Azzurra TV"
+  },
+  {
+   "id": "presepe-sommerso-a-laveno-mombello-2027-01-02",
+   "category": "altro",
+   "title": "Presepe Sommerso a Laveno Mombello",
+   "start": "2027-01-02",
+   "end": "2027-01-09",
+   "town": "Laveno",
+   "place": "Piazza Caduti del Lavoro, Laveno Mombello",
+   "sponda": "lombarda",
+   "url": "https://www.in-lombardia.it/index%2Ephp/evento/presepe-sommerso-laveno-mombello-0",
+   "source": "inlombardia",
+   "sourceName": "in-Lombardia"
   },
   {
    "id": "i-ricordi-della-soffitta-ad-arona-2027-01-03",
