@@ -23,6 +23,7 @@ jobs:
       - run: npm ci
       - run: npm run aggregate
       - name: Riscrivi le notizie della redazione
+        id: riscrivi
         continue-on-error: true
         run: node scripts/rewrite-news.mjs
         env:
@@ -38,3 +39,8 @@ jobs:
           git diff --cached --quiet || git commit -m "Dati aggiornati $(date -u +'%Y-%m-%d %H:%M')"
           git pull --rebase origin main
           git push
+      - name: Segnala errori della riscrittura notizie
+        if: steps.riscrivi.outcome == 'failure'
+        run: |
+          echo "::error::La riscrittura delle notizie e' andata in errore: vedi il passo Riscrivi le notizie della redazione."
+          exit 1
